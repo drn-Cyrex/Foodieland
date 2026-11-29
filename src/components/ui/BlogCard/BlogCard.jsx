@@ -12,22 +12,27 @@ const BlogCard = (props) => {
 
    return (
       <article className="blog-card">
-         <a
-            href={`/blog/${slug}`}
-            className="blog-card__link"
-         >
-            <div className="blog-card__image">
-               <img
-                  src={getAssetUrl(image.src)}
-                  alt={image.alt}
-               />
-            </div>
 
-            <div className="blog-card__info">
-               <h3>{title}</h3>
-               <p>{description}</p>
-            </div>
-         </a>
+         <div className="blog-card__image">
+            <img
+               src={getAssetUrl(image.src)}
+               alt={image.alt}
+            />
+         </div>
+
+         <div className="blog-card__info">
+            <h3>{title}</h3>
+            <p>{description}</p>
+
+            <a
+               href={`/blog/${slug}`}
+               className="blog-card__link"
+            >
+
+               more details
+            </a>
+         </div>
+         
       </article>
    )
 }
