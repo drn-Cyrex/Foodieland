@@ -30,6 +30,7 @@
       transform: translateY(-50%);
       color: var(--color-white);
       pointer-events: none;
+      color: gray;
 
       transition:
          top 0.2s ease,
@@ -56,29 +57,19 @@
    }
 
    button {
+      height: 100%;
       flex-shrink: 0;
-      border: none;
+      border-radius: var(--radius);
       background-color: transparent;
       cursor: pointer;
-
-      filter: grayscale(80%);
-      opacity: 0.7;
-
-      transition:
-         filter 0.25s ease,
-         opacity 0.25s ease,
-         scale 0.15s ease;
 
       &:active {
          scale: 0.95;
       }
 
-      img {
-         scale: 1.4;
-         width: 40px;
-         height: 40px;
-         object-fit: cover;
-         border-radius: 50%;
+      .icon {
+         --iconSize: 32px;
+         color: gray;
       }
    }
 
@@ -90,12 +81,10 @@
       padding-inline: 5px;
       font-size: 12px;
       background-color: var(--color-bg);
-      color: gray;
    }
 
    // Button becomes active only when the input is valid
-   &:has(input:valid) button {
-      filter: grayscale(0);
-      opacity: 1;
+   &:has(input:valid) button > .icon {
+      color: white;
    }
 }

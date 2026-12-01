@@ -1,4 +1,5 @@
 import './Field.scss'
+import Icon from '../Icon/Icon'
 
 const Field = (props) => {
 
@@ -8,8 +9,7 @@ const Field = (props) => {
       name,
       id,
       ariaLabel,
-      imageSrc,
-      imageAlt,
+      iconName,
    } = props
 
    return (
@@ -31,7 +31,7 @@ const Field = (props) => {
             type="submit"
             aria-label={ariaLabel}
          >
-            <img src={imageSrc} alt={imageAlt} />
+            <Icon name={iconName} />
          </button>
       </div>
    )

@@ -19,8 +19,7 @@ const BlogHero = () => {
                name="search"
                id="blog-search"
                ariaLabel="Search"
-               imageSrc="/src/assets/icons/blog-search.png"
-               imageAlt=""
+               iconName="search"
             />
          </form>
 

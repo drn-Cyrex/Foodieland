@@ -2,7 +2,6 @@ import "./Subscribe.scss"
 import Field from "@/components/ui/Field/Field"
 import Section from "@/layouts/Section/Section"
 
-
 const Subscribe = () => {
    return (
       <Section
@@ -20,8 +19,7 @@ const Subscribe = () => {
                name="subscribe-mail"
                id="subscribe-mail"
                ariaLabel="mail"
-               imageSrc="/src/assets/icons/mail-arrow-2.png" 
-               imageAlt="submitting the form"
+               iconName="mail"
             />
          </form>
 
