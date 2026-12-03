@@ -1,6 +1,5 @@
 .form-group {
    --color-gradient: var(--color-accent);
-
    position: relative;
    width: fluid(500, 250, desktop, mobile);
    border-radius: var(--radius);
@@ -28,10 +27,29 @@
       top: 50%;
       left: 20px;
       transform: translateY(-50%);
-      color: var(--color-white);
-      pointer-events: none;
       color: gray;
+      pointer-events: none;
 
+      /*
+       * Важно:
+       * span должен быть inline-block,
+       * иначе transform отдельных букв
+       * работать нормально не будет.
+       */
+      .form-group__letter {
+         display: inline-block;
+         /*
+          * Убираем CSS transition.
+          *
+          * Теперь движением управляет
+          * Web Animations API.
+          */
+         will-change: transform, opacity;
+      }
+      /*
+       * Сам label по-прежнему
+       * поднимается наверх.
+       */
       transition:
          top 0.2s ease,
          transform 0.2s ease,
@@ -39,18 +57,14 @@
          background-color 0.2s ease,
          color 0.2s ease;
    }
-
    input {
       width: 100%;
       padding-block: fluid(20, 15, desktop, mobile);
       padding-inline: 10px;
-
       border: none;
       background-color: transparent;
-
       font-size: fluid(16, 14, desktop, mobile);
       color: var(--color-white);
-
       &:focus {
          outline: none;
       }
@@ -62,28 +76,33 @@
       border-radius: var(--radius);
       background-color: transparent;
       cursor: pointer;
-
       &:active {
          scale: 0.95;
       }
 
       .icon {
          --iconSize: 32px;
+
          color: gray;
       }
    }
 
-   // Floating label
+   /*
+    * Floating label
+    */
    &:focus-within label,
    &:has(input:not(:placeholder-shown)) label {
-      top: 0;
+      top: 50%;
       transform: translateY(-50%);
       padding-inline: 5px;
       font-size: 12px;
-      background-color: var(--color-bg);
+      background-color: transparent;
    }
 
-   // Button becomes active only when the input is valid
+   /*
+    * Button becomes active
+    * when input is valid
+    */
    &:has(input:valid) button > .icon {
       color: white;
    }

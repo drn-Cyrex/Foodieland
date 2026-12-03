@@ -13,7 +13,7 @@ const Field = (props) => {
    } = props
 
    return (
-      <div className="form-group" action="">
+      <div className="form-group">
 
          <label htmlFor={id}>
             {label}
@@ -23,7 +23,7 @@ const Field = (props) => {
             type={type}
             name={name}
             id={id}
-            placeholder=''
+            placeholder=""
             required
          />
 
@@ -33,10 +33,9 @@ const Field = (props) => {
          >
             <Icon name={iconName} />
          </button>
+
       </div>
    )
 }
 
 export default Field
-
-
