@@ -17,7 +17,7 @@
          "cook": 2
       },
       "tags": ["healthy", "quick", "popular"],
-      "backgroundImgSrc": "images/recipes/lunch/8.png",
+      "backgroundImgSrc": "images/recipes/lunch/mixed-mayo-salad.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -118,7 +118,7 @@
          "cook": 2
       },
       "tags": ["healthy", "vegan", "quick"],
-      "backgroundImgSrc": "images/recipes/lunch/8.png",
+      "backgroundImgSrc": "images/recipes/lunch/tropical-fruit-salad.png",
       "isLiked": false,
       "video": {
          "sources": [
@@ -219,7 +219,7 @@
          "cook": 5
       },
       "tags": ["meat", "healthy", "popular"],
-      "backgroundImgSrc": "images/recipes/lunch/8.png",
+      "backgroundImgSrc": "images/recipes/lunch/rainbow-chicken-salad.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -318,7 +318,7 @@
          "cook": 10
       },
       "tags": ["healthy", "comfort"],
-      "backgroundImgSrc": "images/recipes/lunch/8.png",
+      "backgroundImgSrc": "images/recipes/lunch/japanese-fried-rice-asparagus.png",
       "isLiked": false,
       "video": {
          "sources": [
@@ -417,7 +417,7 @@
          "cook": 2
       },
       "tags": ["healthy", "quick", "popular"],
-      "backgroundImgSrc": "images/recipes/lunch/8.png",
+      "backgroundImgSrc": "images/recipes/lunch/classic-caesar-salad.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -518,7 +518,7 @@
          "cook": 20
       },
       "tags": ["vegan", "comfort", "healthy"],
-      "backgroundImgSrc": "images/recipes/lunch/8.png",
+      "backgroundImgSrc": "images/recipes/lunch/tomato-basil-soup.png",
       "isLiked": false,
       "video": {
          "sources": [
@@ -613,7 +613,7 @@
          "cook": 8
       },
       "tags": ["vegan", "quick", "popular"],
-      "backgroundImgSrc": "images/recipes/lunch/8.png",
+      "backgroundImgSrc": "images/recipes/lunch/grilled-veggie-wrap.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -707,7 +707,7 @@
          "cook": 10
       },
       "tags": ["comfort", "quick"],
-      "backgroundImgSrc": "images/recipes/lunch/8.png",
+      "backgroundImgSrc": "images/recipes/lunch/pesto-pasta-bowl.png",
       "isLiked": false,
       "video": {
          "sources": [
@@ -808,7 +808,7 @@
          "cook": 2
       },
       "tags": ["healthy", "vegan", "popular"],
-      "backgroundImgSrc": "images/recipes/lunch/8.png",
+      "backgroundImgSrc": "images/recipes/lunch/mediterranean-quinoa-salad.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -906,7 +906,7 @@
          "cook": 20
       },
       "tags": ["comfort", "healthy"],
-      "backgroundImgSrc": "images/recipes/lunch/8.png",
+      "backgroundImgSrc": "images/recipes/lunch/creamy-potato-soup.png",
       "isLiked": false,
       "video": {
          "sources": [
