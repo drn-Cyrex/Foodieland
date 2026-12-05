@@ -17,7 +17,7 @@
          "cook": 15
       },
       "tags": ["meat", "comfort", "popular"],
-      "backgroundImgSrc": "images/recipes/meat/0.png",
+      "backgroundImgSrc": "images/recipes/meat/wagyu-cheeseburger.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -130,7 +130,7 @@
          "cook": 25
       },
       "tags": ["meat", "comfort"],
-      "backgroundImgSrc": "images/recipes/meat/0.png",
+      "backgroundImgSrc": "images/recipes/meat/wagyu-cheeseburger-boosts.png",
       "isLiked": false,
       "video": {
          "sources": [
@@ -244,7 +244,7 @@
          "cook": 15
       },
       "tags": ["meat", "healthy", "popular"],
-      "backgroundImgSrc": "images/recipes/meat/0.png",
+      "backgroundImgSrc": "images/recipes/meat/lime-roasted-salmon.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -350,7 +350,7 @@
          "cook": 10
       },
       "tags": ["meat", "comfort"],
-      "backgroundImgSrc": "images/recipes/meat/0.png",
+      "backgroundImgSrc": "images/recipes/meat/chicken-meatballs-cream-cheese.png",
       "isLiked": false,
       "video": {
          "sources": [
@@ -452,7 +452,7 @@
          "cook": 20
       },
       "tags": ["meat", "comfort", "popular"],
-      "backgroundImgSrc": "images/recipes/meat/0.png",
+      "backgroundImgSrc": "images/recipes/meat/creamy-chicken-bacon-pasta.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -557,7 +557,7 @@
          "cook": 25
       },
       "tags": ["meat", "comfort"],
-      "backgroundImgSrc": "images/recipes/meat/0.png",
+      "backgroundImgSrc": "images/recipes/meat/one-pot-chicken-rice.png",
       "isLiked": false,
       "video": {
          "sources": [
@@ -658,7 +658,7 @@
          "cook": 20
       },
       "tags": ["meat", "comfort", "popular"],
-      "backgroundImgSrc": "images/recipes/meat/0.png",
+      "backgroundImgSrc": "images/recipes/meat/bbq-spicy-sandwiches.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -758,7 +758,7 @@
          "cook": 18
       },
       "tags": ["meat", "comfort"],
-      "backgroundImgSrc": "images/recipes/meat/0.png",
+      "backgroundImgSrc": "images/recipes/meat/chicken-ramen-mushroom.png",
       "isLiked": false,
       "video": {
          "sources": [

@@ -5,9 +5,9 @@
    height: fit-content;
    border-radius: var(--radius);
    background-position-y: center;
-   background-position-x: 15px;
+   background-position-x: fluid(20, 0, desktop, mobile);
    background-repeat: no-repeat;
-   background-size: fluid(170, 80, desktop, mobile);
+   background-size: fluid(190, 110, desktop, mobile);
    background-origin: content-box;
    transition:
       background-color 0.5s ease,
@@ -46,28 +46,9 @@
 }
 
 .rcp-card-standard__info {
+   width: 75%;
    text-wrap: balance;
    text-align: end;
-
-   h3,
-   p {
-      margin-inline-start: auto;
-      width: fit-content;
-   }
-
-   h3 {
-      max-inline-size: 25ch;
-      @include tablet {
-         max-inline-size: 20ch;
-      }
-   }
-   p {
-      max-inline-size: 30ch;
-
-      @include tablet {
-         max-inline-size: 25ch;
-      }
-   }
 }
 
 .rcp-card-standard__footer {
