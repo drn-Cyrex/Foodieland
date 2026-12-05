@@ -17,7 +17,7 @@
          "cook": 10
       },
       "tags": ["vegan", "healthy", "comfort"],
-      "backgroundImgSrc": "images/recipes/vegan/4.png",
+      "backgroundImgSrc": "images/recipes/vegan/cauliflower-walnut-taco-meat.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -112,7 +112,7 @@
          "cook": 7
       },
       "tags": ["vegan", "quick", "healthy"],
-      "backgroundImgSrc": "images/recipes/vegan/4.png",
+      "backgroundImgSrc": "images/recipes/vegan/firecracker-vegan-lettuce-wraps.png",
       "isLiked": false,
       "video": {
          "sources": [
@@ -215,7 +215,7 @@
          "cook": 15
       },
       "tags": ["vegan", "healthy", "comfort"],
-      "backgroundImgSrc": "images/recipes/vegan/4.png",
+      "backgroundImgSrc": "images/recipes/vegan/vegan-buddha-bowl.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -318,7 +318,7 @@
          "cook": 20
       },
       "tags": ["vegan", "comfort", "healthy"],
-      "backgroundImgSrc": "images/recipes/vegan/4.png",
+      "backgroundImgSrc": "images/recipes/vegan/vegan-chickpea-curry.png",
       "isLiked": false,
       "video": {
          "sources": [
@@ -415,7 +415,7 @@
          "cook": 10
       },
       "tags": ["vegan", "quick", "comfort"],
-      "backgroundImgSrc": "images/recipes/vegan/4.png",
+      "backgroundImgSrc": "images/recipes/vegan/vegan-avocado-pasta.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -510,7 +510,7 @@
          "cook": 25
       },
       "tags": ["vegan", "comfort", "healthy"],
-      "backgroundImgSrc": "images/recipes/vegan/4.png",
+      "backgroundImgSrc": "images/recipes/vegan/vegan-lentil-soup.png",
       "isLiked": false,
       "video": {
          "sources": [
@@ -607,7 +607,7 @@
          "cook": 12
       },
       "tags": ["vegan", "quick", "healthy"],
-      "backgroundImgSrc": "images/recipes/vegan/4.png",
+      "backgroundImgSrc": "images/recipes/vegan/vegan-tofu-stir-fry.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -703,7 +703,7 @@
          "cook": 10
       },
       "tags": ["vegan", "healthy", "quick"],
-      "backgroundImgSrc": "images/recipes/vegan/4.png",
+      "backgroundImgSrc": "images/recipes/vegan/vegan-quinoa-bowl.png",
       "isLiked": false,
       "video": {
          "sources": [
@@ -798,7 +798,7 @@
          "cook": 20
       },
       "tags": ["vegan", "comfort", "healthy"],
-      "backgroundImgSrc": "images/recipes/vegan/4.png",
+      "backgroundImgSrc": "images/recipes/vegan/vegan-mushroom-risotto.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -893,7 +893,7 @@
          "cook": 25
       },
       "tags": ["vegan", "comfort", "healthy"],
-      "backgroundImgSrc": "images/recipes/vegan/4.png",
+      "backgroundImgSrc": "images/recipes/vegan/vegan-sweet-potato-chili.png",
       "isLiked": false,
       "video": {
          "sources": [

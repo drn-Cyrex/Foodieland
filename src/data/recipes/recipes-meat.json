@@ -853,7 +853,7 @@
          "cook": 15
       },
       "tags": ["meat", "comfort", "popular"],
-      "backgroundImgSrc": "images/recipes/meat/0.png",
+      "backgroundImgSrc": "images/recipes/meat/grilled-steak-classic.png",
       "isLiked": true,
       "video": {
          "sources": [
@@ -951,7 +951,7 @@
          "cook": 12
       },
       "tags": ["meat", "quick"],
-      "backgroundImgSrc": "images/recipes/meat/0.png",
+      "backgroundImgSrc": "images/recipes/meat/crispy-chicken-strips.png",
       "isLiked": false,
       "video": {
          "sources": [
