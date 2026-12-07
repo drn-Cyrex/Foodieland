@@ -5,8 +5,8 @@
       "title": "Crochet Projects for Noodle Lovers",
       "description": "Creative crochet projects inspired by food, comfort and everything we love about a cozy kitchen.",
       "image": {
-         "src": "/images/blog/1.jpg",
-         "alt": "Crochet Projects for Noodle Lovers"
+         "src": "/src/assets/images/blog/1.jpg",
+         "alt": "Crochet food-inspired projects for noodle lovers"
       },
       "author": {
          "name": "Wade Warren",
@@ -17,7 +17,7 @@
       "content": [
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis."
+            "text": "Food and crochet have more in common than you might expect. Both are creative, comforting and perfect for slowing down after a busy day. If you love noodles, cozy kitchens and handmade projects, these playful crochet ideas are a fun way to bring your favorite foods into your home."
          },
          {
             "type": "heading",
@@ -25,7 +25,7 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vehicula sed velit a faucibus. In feugiat vestibulum velit vel pulvinar."
+            "text": "Try making colorful noodle bowls, tiny ramen toppings or a set of crocheted vegetables for your kitchen shelf. Simple shapes work especially well for beginners, while more experienced crocheters can experiment with different textures and detailed toppings."
          },
          {
             "type": "heading",
@@ -33,19 +33,18 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce id mollis ex. Praesent feugiat elementum ex ut suscipit."
+            "text": "Start with one small project and choose colors inspired by your favorite dish. A handmade bowl of noodles can become a playful decoration, a gift for a food-loving friend or simply a cheerful reminder that hobbies do not always have to be practical."
          }
       ]
    },
-
    {
       "id": 2,
       "slug": "full-guide-to-becoming-a-professional-chef",
       "title": "Full Guide to Becoming a Professional Chef",
       "description": "Learn what it takes to build a career in the food industry, develop your skills and become a professional chef.",
       "image": {
-         "src": "/images/blog/2.jpg",
-         "alt": "Professional chef preparing food"
+         "src": "/src/assets/images/blog/2.jpg",
+         "alt": "Professional chef preparing food in a restaurant kitchen"
       },
       "author": {
          "name": "Wade Warren",
@@ -60,7 +59,7 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis. Ut vehicula sed velit a faucibus. In feugiat vestibulum velit vel pulvinar."
+            "text": "My first kitchen job was much less glamorous than people imagine. I started by preparing ingredients, cleaning equipment and watching experienced cooks during service. Those early shifts taught me that professional cooking is built on discipline, consistency and a willingness to learn."
          },
          {
             "type": "heading",
@@ -68,20 +67,15 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis. Ut vehicula sed velit a faucibus. In feugiat vestibulum velit vel pulvinar."
+            "text": "The best part is seeing a simple collection of ingredients become something people genuinely enjoy. Every service is different, and there is always another technique, ingredient or style of cooking to discover."
          },
          {
             "type": "heading",
             "text": "Do you cook at home on your days off?"
          },
          {
-            "type": "image",
-            "src": "/images/blog/placeholder.jpg",
-            "alt": "Chef preparing food at home"
-         },
-         {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis. Ut vehicula sed velit a faucibus. In feugiat vestibulum velit vel pulvinar. Fusce id mollis ex. Praesent feugiat elementum ex ut suscipit."
+            "text": "Sometimes, but I usually keep things simple. After a long week in a professional kitchen, I enjoy making pasta, roasting vegetables or preparing a relaxed meal with friends. Cooking at home feels completely different when there is no ticket rail waiting for you."
          },
          {
             "type": "heading",
@@ -89,11 +83,11 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis. Ut vehicula sed velit a faucibus. In feugiat vestibulum velit vel pulvinar. Fusce id mollis ex. Praesent feugiat elementum ex ut suscipit."
+            "text": "Learn the fundamentals before worrying about complicated techniques. Practice knife skills, understand how heat changes ingredients and pay attention to seasoning. Most importantly, stay curious and treat every kitchen as an opportunity to learn from the people around you."
          },
          {
             "type": "quote",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio."
+            "text": "A great chef never stops learning, because every ingredient and every kitchen has something new to teach."
          },
          {
             "type": "heading",
@@ -101,19 +95,18 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis. Ut vehicula sed velit a faucibus. In feugiat vestibulum velit vel pulvinar. Fusce id mollis ex. Praesent feugiat elementum ex ut suscipit."
+            "text": "Many people think professional cooking is mostly about creativity. Creativity matters, but consistency matters just as much. A professional chef needs to deliver the same quality under pressure, communicate clearly with the team and remain focused when service becomes demanding."
          }
       ]
    },
-
    {
       "id": 3,
       "slug": "plantain-and-pinto-stew-with-aji-verde",
       "title": "Plantain and Pinto Stew with Aji Verde",
       "description": "A comforting plantain and pinto bean stew served with a fresh and vibrant Aji Verde sauce.",
       "image": {
-         "src": "/images/blog/3.jpg",
-         "alt": "Plantain and Pinto Stew with Aji Verde"
+         "src": "/src/assets/images/blog/3.jpg",
+         "alt": "Plantain and pinto bean stew served with Aji Verde"
       },
       "author": {
          "name": "Dianne Russell",
@@ -124,7 +117,7 @@
       "content": [
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis."
+            "text": "This hearty stew brings together sweet ripe plantains, creamy pinto beans and a rich tomato-based broth. The combination is comforting without feeling heavy, while the bright Aji Verde adds freshness, acidity and a gentle kick of heat."
          },
          {
             "type": "heading",
@@ -132,28 +125,22 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vehicula sed velit a faucibus. In feugiat vestibulum velit vel pulvinar."
-         },
-         {
-            "type": "image",
-            "src": "/images/blog/placeholder.jpg",
-            "alt": "Plantain and pinto stew"
+            "text": "The key is allowing the plantains to soften without losing their shape. Pinto beans add body to the stew, while onion, garlic and warm spices create a deep savory base. A spoonful of Aji Verde just before serving brings everything together."
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce id mollis ex. Praesent feugiat elementum ex ut suscipit."
+            "text": "For the best texture, let the stew simmer gently rather than boiling it aggressively. Serve it with rice or warm bread and finish with fresh herbs, lime and plenty of Aji Verde."
          }
       ]
    },
-
    {
       "id": 4,
       "slug": "were-hiring-a-communications-assistant",
       "title": "We’re Hiring a Communications Assistant!",
       "description": "Join our team and help us share great food stories, recipes and ideas with our growing community.",
       "image": {
-         "src": "/images/blog/4.jpg",
-         "alt": "Communications Assistant"
+         "src": "/src/assets/images/blog/4.jpg",
+         "alt": "Foodieland communications team working together"
       },
       "author": {
          "name": "Foodieland Team",
@@ -164,7 +151,7 @@
       "content": [
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis."
+            "text": "Foodieland is growing, and we are looking for a Communications Assistant to help us tell better food stories. This role is ideal for someone who enjoys writing, organizing ideas and discovering new ways to connect with a food-loving audience."
          },
          {
             "type": "heading",
@@ -172,7 +159,7 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vehicula sed velit a faucibus. In feugiat vestibulum velit vel pulvinar."
+            "text": "You will help prepare content for our blog, newsletters and social channels. You will work with writers, photographers and the wider editorial team to turn recipes, interviews and food trends into engaging stories."
          },
          {
             "type": "heading",
@@ -180,19 +167,18 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce id mollis ex. Praesent feugiat elementum ex ut suscipit."
+            "text": "We are looking for someone with strong written communication skills, good attention to detail and genuine curiosity about food. Previous editorial or communications experience is helpful, but a thoughtful portfolio and a willingness to learn matter just as much."
          }
       ]
    },
-
    {
       "id": 5,
       "slug": "10-easy-recipes-for-busy-weeknights",
       "title": "10 Easy Recipes for Busy Weeknights",
       "description": "Quick and satisfying recipes for evenings when you want something delicious without spending hours in the kitchen.",
       "image": {
-         "src": "/images/blog/5.jpg",
-         "alt": "Easy recipes for busy weeknights"
+         "src": "/src/assets/images/blog/5.jpg",
+         "alt": "Quick and easy homemade weeknight dinners"
       },
       "author": {
          "name": "Robert Fox",
@@ -207,7 +193,7 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis."
+            "text": "A busy evening does not have to mean skipping a proper dinner. The best weeknight recipes use a small number of reliable ingredients and focus on techniques that deliver plenty of flavor without creating extra work."
          },
          {
             "type": "heading",
@@ -215,19 +201,22 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vehicula sed velit a faucibus. In feugiat vestibulum velit vel pulvinar."
+            "text": "Keep a few flexible ingredients in your kitchen, such as eggs, pasta, canned beans, rice and seasonal vegetables. They can quickly become stir-fries, pasta dishes, grain bowls, soups or simple roasted dinners depending on what you have available."
+         },
+         {
+            "type": "paragraph",
+            "text": "Another useful trick is preparing one component ahead of time. A batch of cooked grains, roasted vegetables or a simple sauce can turn into several different meals throughout the week."
          }
       ]
    },
-
    {
       "id": 6,
       "slug": "how-to-build-a-better-breakfast-routine",
       "title": "How to Build a Better Breakfast Routine",
       "description": "Simple ideas to make your mornings easier, more balanced and much more enjoyable.",
       "image": {
-         "src": "/images/blog/6.jpg",
-         "alt": "Healthy breakfast"
+         "src": "/src/assets/images/blog/6.jpg",
+         "alt": "Balanced breakfast with fresh fruit and simple ingredients"
       },
       "author": {
          "name": "Leslie Alexander",
@@ -238,7 +227,7 @@
       "content": [
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis."
+            "text": "A good breakfast routine does not need to be complicated. The goal is to create a few reliable options that are easy to prepare and enjoyable enough that you will actually want to make them on busy mornings."
          },
          {
             "type": "heading",
@@ -246,19 +235,26 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vehicula sed velit a faucibus."
+            "text": "Build your breakfast around ingredients that can be mixed and matched throughout the week. Fresh fruit, yogurt, eggs, oats, whole-grain bread and a few favorite toppings can create several different combinations without filling your kitchen with specialty products."
+         },
+         {
+            "type": "heading",
+            "text": "Make mornings easier"
+         },
+         {
+            "type": "paragraph",
+            "text": "Prepare whatever you can the night before. Overnight oats, washed fruit, boiled eggs or pre-portioned toppings can save valuable time when your morning is already busy."
          }
       ]
    },
-
    {
       "id": 7,
       "slug": "the-ultimate-guide-to-homemade-pasta",
       "title": "The Ultimate Guide to Homemade Pasta",
       "description": "Everything you need to know about making fresh pasta at home, from dough to the final dish.",
       "image": {
-         "src": "/images/blog/7.jpg",
-         "alt": "Homemade pasta"
+         "src": "/src/assets/images/blog/7.jpg",
+         "alt": "Fresh homemade pasta being prepared in a kitchen"
       },
       "author": {
          "name": "Courtney Henry",
@@ -273,28 +269,34 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis."
+            "text": "Homemade pasta begins with a simple combination of flour and eggs, but the texture depends on how you work the dough. Knead it until smooth and elastic, then give it enough time to rest before rolling."
          },
          {
-            "type": "image",
-            "src": "/images/blog/placeholder.jpg",
-            "alt": "Fresh homemade pasta"
+            "type": "heading",
+            "text": "Roll and shape the pasta"
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce id mollis ex."
+            "text": "Roll the dough gradually rather than trying to reach the final thickness in one pass. Once it is thin and even, cut it into ribbons for a simple pasta dinner or use it to make filled shapes such as ravioli."
+         },
+         {
+            "type": "heading",
+            "text": "Finish with a simple sauce"
+         },
+         {
+            "type": "paragraph",
+            "text": "Fresh pasta cooks quickly, so prepare your sauce before dropping the pasta into boiling water. A simple tomato sauce, brown butter with herbs or garlic and olive oil can be enough to let the texture of the homemade pasta shine."
          }
       ]
    },
-
    {
       "id": 8,
       "slug": "simple-meals-that-actually-taste-amazing",
       "title": "Simple Meals That Actually Taste Amazing",
       "description": "You don't need complicated techniques to make food that tastes great. Here are some simple ideas to try.",
       "image": {
-         "src": "/images/blog/8.jpg",
-         "alt": "Simple homemade meal"
+         "src": "/src/assets/images/blog/8.jpg",
+         "alt": "Simple flavorful homemade meal prepared in a home kitchen"
       },
       "author": {
          "name": "Theresa Webb",
@@ -305,7 +307,7 @@
       "content": [
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis."
+            "text": "Great home cooking is often about getting a few basic things right rather than using complicated techniques. Fresh ingredients, proper seasoning and enough heat can transform an otherwise simple meal."
          },
          {
             "type": "heading",
@@ -313,19 +315,26 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vehicula sed velit a faucibus."
+            "text": "Choose ingredients that already have plenty of natural flavor. Ripe tomatoes, fresh herbs, good olive oil, seasonal vegetables and properly cooked grains can form the foundation of an impressive meal."
+         },
+         {
+            "type": "heading",
+            "text": "Build flavor as you cook"
+         },
+         {
+            "type": "paragraph",
+            "text": "Season gradually instead of waiting until the very end. Browning vegetables, toasting spices and finishing a dish with something acidic can add depth without requiring a complicated recipe."
          }
       ]
    },
-
    {
       "id": 9,
       "slug": "kitchen-essentials-every-home-cook-needs",
       "title": "Kitchen Essentials Every Home Cook Needs",
       "description": "A practical look at the tools that make everyday cooking easier and more enjoyable.",
       "image": {
-         "src": "/images/blog/9.jpg",
-         "alt": "Kitchen essentials"
+         "src": "/src/assets/images/blog/9.jpg",
+         "alt": "Essential kitchen tools for everyday home cooking"
       },
       "author": {
          "name": "Jerome Bell",
@@ -340,7 +349,7 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis."
+            "text": "You do not need a kitchen full of specialized equipment to cook well. A reliable chef's knife, sturdy cutting board, large skillet, saucepan, baking tray and a few good utensils will cover most everyday cooking tasks."
          },
          {
             "type": "heading",
@@ -348,19 +357,22 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vehicula sed velit a faucibus."
+            "text": "Spend more on the tools you use every day. A comfortable knife, a durable pan and accurate measuring equipment can make cooking easier for years, while inexpensive specialty gadgets often end up taking space in a drawer."
+         },
+         {
+            "type": "paragraph",
+            "text": "The best kitchen is not necessarily the one with the most equipment. It is the one where every tool has a purpose and can be reached when you need it."
          }
       ]
    },
-
    {
       "id": 10,
       "slug": "how-to-make-restaurant-style-food-at-home",
       "title": "How to Make Restaurant-Style Food at Home",
       "description": "A few practical techniques that can make your homemade meals feel a little more special.",
       "image": {
-         "src": "/images/blog/10.jpg",
-         "alt": "Restaurant-style food at home"
+         "src": "/src/assets/images/blog/10.jpg",
+         "alt": "Restaurant-style dish prepared at home"
       },
       "author": {
          "name": "Guy Hawkins",
@@ -371,7 +383,7 @@
       "content": [
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis."
+            "text": "Restaurant-style cooking at home is less about expensive ingredients and more about attention to detail. Good seasoning, proper cooking temperatures and a thoughtful presentation can make a familiar dish feel much more special."
          },
          {
             "type": "heading",
@@ -379,19 +391,26 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce id mollis ex. Praesent feugiat elementum ex ut suscipit."
+            "text": "Give each component enough space on the plate and wipe away any spills before serving. Add fresh herbs, a small drizzle of sauce or a few carefully placed ingredients for contrast and color."
+         },
+         {
+            "type": "heading",
+            "text": "Finish with confidence"
+         },
+         {
+            "type": "paragraph",
+            "text": "Taste the food before it reaches the table. A final pinch of salt, squeeze of lemon or spoonful of sauce can bring the entire dish together and create the kind of finish that makes home cooking feel restaurant-worthy."
          }
       ]
    },
-
    {
       "id": 11,
       "slug": "fresh-ideas-for-your-weekend-dinner",
       "title": "Fresh Ideas for Your Weekend Dinner",
       "description": "Give your weekend dinner something different with these simple and flavorful ideas.",
       "image": {
-         "src": "/images/blog/11.jpg",
-         "alt": "Weekend dinner"
+         "src": "/src/assets/images/blog/11.jpg",
+         "alt": "Fresh and inviting weekend dinner table"
       },
       "author": {
          "name": "Annette Black",
@@ -406,24 +425,30 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis."
+            "text": "The weekend is a good time to cook something that feels a little different from your usual weeknight meals. Try a colorful grain bowl, a slow-roasted main dish or a homemade pasta dinner that gives everyone a reason to stay at the table a little longer."
          },
          {
-            "type": "image",
-            "src": "/images/blog/placeholder.jpg",
-            "alt": "Weekend dinner table"
+            "type": "heading",
+            "text": "Add something fresh"
+         },
+         {
+            "type": "paragraph",
+            "text": "A fresh salad, herb sauce or seasonal vegetable can balance a rich main dish and make the entire meal feel lighter. Simple additions such as lemon, fresh herbs and toasted nuts can also bring plenty of texture and flavor."
+         },
+         {
+            "type": "paragraph",
+            "text": "Finish the meal with something easy to share, such as fresh fruit, a simple cake or a small selection of desserts. The goal is not to make everything complicated, but to create a dinner that feels special."
          }
       ]
    },
-
    {
       "id": 12,
       "slug": "a-beginners-guide-to-cooking-with-herbs",
       "title": "A Beginner’s Guide to Cooking with Herbs",
       "description": "Learn how to use fresh herbs to add more aroma, flavor and character to everyday dishes.",
       "image": {
-         "src": "/images/blog/12.jpg",
-         "alt": "Fresh cooking herbs"
+         "src": "/src/assets/images/blog/12.jpg",
+         "alt": "Fresh culinary herbs prepared for home cooking"
       },
       "author": {
          "name": "Jenny Wilson",
@@ -438,7 +463,7 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur ac ultrices odio. Nulla at congue diam, at dignissim turpis."
+            "text": "If you are new to cooking with fresh herbs, start with a small selection such as parsley, basil, cilantro, rosemary and thyme. Each has a distinct character, but all can quickly make everyday dishes more aromatic."
          },
          {
             "type": "heading",
@@ -446,7 +471,11 @@
          },
          {
             "type": "paragraph",
-            "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut vehicula sed velit a faucibus. In feugiat vestibulum velit vel pulvinar."
+            "text": "Soft herbs such as parsley, basil and cilantro are usually best added near the end of cooking so their fresh aroma remains noticeable. Hardier herbs such as rosemary and thyme can be added earlier to infuse sauces, soups and roasted vegetables."
+         },
+         {
+            "type": "paragraph",
+            "text": "Do not be afraid to experiment. A small handful of chopped herbs can brighten pasta, salads, roasted vegetables, eggs and even simple sandwiches."
          }
       ]
    }

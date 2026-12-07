@@ -1,5 +1,5 @@
+import { Image } from "minista"
 import "./BlogCard.scss"
-import getAssetUrl from "@/utils/getAssetUrl"
 
 const BlogCard = (props) => {
 
@@ -14,10 +14,7 @@ const BlogCard = (props) => {
       <article className="blog-card">
 
          <div className="blog-card__image">
-            <img
-               src={getAssetUrl(image.src)}
-               alt={image.alt}
-            />
+            <Image src={image.src} alt={image.alt} />
          </div>
 
          <div className="blog-card__info">
