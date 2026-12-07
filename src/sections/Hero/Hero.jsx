@@ -10,7 +10,7 @@ const Hero = () => {
                <div className="swiper-slide">
                   <HeroContent
                      category={{
-                        imgSrc: '/src/assets/images/scroll.png',
+                        imgSrc: '/src/assets/images/fire.png',
                         label: 'Hot Recipes'
                      }}
                      title='Fragrant chicken grill with haze'
@@ -30,7 +30,7 @@ const Hero = () => {
                <div className="swiper-slide">
                   <HeroContent
                      category={{
-                        imgSrc: '/src/assets/images/scroll.png',
+                        imgSrc: '/src/assets/images/fire.png',
                         label: 'Hot Recipes'
                      }}
                      title='The magic of Asian sauce'
@@ -50,7 +50,7 @@ const Hero = () => {
                <div className="swiper-slide">
                   <HeroContent
                      category={{
-                        imgSrc: '/src/assets/images/scroll.png',
+                        imgSrc: '/src/assets/images/fire.png',
                         label: 'Hot Recipes'
                      }}
                      title=' Fundamentals of Taste'

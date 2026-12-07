@@ -4,6 +4,7 @@ import clsx from 'clsx'
 import Icon from '../Icon/Icon'
 import AuthorCard from '../AuthorCard/AuthorCard'
 import Button from '../Button/Button'
+import getAssetUrl from '@/utils/getAssetUrl'
 
 const HeroContent = (props) => {
 
@@ -22,6 +23,14 @@ const HeroContent = (props) => {
          <div className='hero-content__body'>
 
             <div className='hero-content__category'>
+               <div
+                  className='hero-content__embers' aria-hidden='true'
+               >
+                  {Array.from(
+                     { length: 6 }, (_, i) => (
+                        <span key={i} className='ember' />
+                     ))}
+               </div>
                <Image
                   className='hero-content__category-image'
                   src={category.imgSrc}

@@ -14,7 +14,7 @@ const BlogHero = () => {
 
          <form className='blog-hero__search' action="">
             <Field
-               label="Search article, news or recipe..."
+               label="Search..."
                type="search"
                name="search"
                id="blog-search"
