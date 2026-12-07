@@ -65,12 +65,52 @@
       </div>
     </header>
     <main class="main">
-      <main>
-        <h1>We’re Hiring a Communications Assistant!</h1>
-        <p>Join our team and help us share great food stories, recipes and ideas with our growing community.</p>
-        <p>5 November 2021</p>
-        <p>Foodieland Team</p>
-      </main>
+      <div class="post-hero container">
+        <div class="post-hero__content">
+          <h1 class="post-hero__title">We’re Hiring a Communications Assistant!</h1>
+          <p class="post-hero__description">Join our team and help us share great food stories, recipes and ideas with our growing community.</p>
+          <article class="author-card">
+            <img class="author-card__image" src="/Foodieland/images/authors/guest.png" alt="Foodieland Team">
+            <div class="author-card__body">
+              <p class="author-card__name">Foodieland Team</p>
+              <time class="author-card__date" dateTime="2021-11-05">5 November 2021</time>
+            </div>
+          </article>
+        </div>
+        <div class="post-hero__media">
+          <img srcset="/Foodieland/assets/images/4-320x182.jpg 320w, /Foodieland/assets/images/4-400x228.jpg 400w, /Foodieland/assets/images/4-640x365.jpg 640w, /Foodieland/assets/images/4-800x456.jpg 800w, /Foodieland/assets/images/4-1024x584.jpg 1024w, /Foodieland/assets/images/4-1280x730.jpg 1280w, /Foodieland/assets/images/4-1344x768.jpg 1344w" src="/Foodieland/assets/images/4-1344x768.jpg" sizes="(min-width: 1344px) 1344px, 100vw" width="1344" height="768" alt="Foodieland communications team working together" decoding="async" loading="lazy">
+        </div>
+      </div>
+      <div class="post-content container">
+        <article>
+          <p>Foodieland is growing, and we are looking for a Communications Assistant to help us tell better food stories. This role is ideal for someone who enjoys writing, organizing ideas and discovering new ways to connect with a food-loving audience.</p>
+          <h2>What will you be working on?</h2>
+          <p>You will help prepare content for our blog, newsletters and social channels. You will work with writers, photographers and the wider editorial team to turn recipes, interviews and food trends into engaging stories.</p>
+          <h2>Who are we looking for?</h2>
+          <p>We are looking for someone with strong written communication skills, good attention to detail and genuine curiosity about food. Previous editorial or communications experience is helpful, but a thoughtful portfolio and a willingness to learn matter just as much.</p>
+        </article>
+      </div>
+      <section class="subscribe container section" aria-labelledby="subscribe">
+        <header class="section__header section__header--vertical">
+          <h2 class="section__title" id="subscribe">Deliciousness to your inbox</h2>
+          <div class="section__description">
+            <p>Get fresh recipes, cooking inspiration, and delicious ideas delivered straight to your inbox. Subscribe and never miss a new recipe from Foodieland.</p>
+          </div>
+        </header>
+        <div class="section__body">
+          <form class="subscribe-form__mail" action="">
+            <div class="form-group">
+              <label for="subscribe-mail">Your email address...</label>
+              <input type="email" name="subscribe-mail" id="subscribe-mail" placeholder="" required="">
+              <button type="submit" aria-label="mail"><span class="icon">
+                  <svg fill="none" stroke="currentColor">
+                    <use href="/Foodieland/assets/images/icons.svg#mail"></use>
+                  </svg>
+                </span></button>
+            </div>
+          </form>
+        </div>
+      </section>
     </main>
     <footer class="footer">
       <div class="footer__main container">

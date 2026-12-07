@@ -65,12 +65,52 @@
       </div>
     </header>
     <main class="main">
-      <main>
-        <h1>A Beginner’s Guide to Cooking with Herbs</h1>
-        <p>Learn how to use fresh herbs to add more aroma, flavor and character to everyday dishes.</p>
-        <p>10 October 2021</p>
-        <p>Jenny Wilson</p>
-      </main>
+      <div class="post-hero container">
+        <div class="post-hero__content">
+          <h1 class="post-hero__title">A Beginner’s Guide to Cooking with Herbs</h1>
+          <p class="post-hero__description">Learn how to use fresh herbs to add more aroma, flavor and character to everyday dishes.</p>
+          <article class="author-card">
+            <img class="author-card__image" src="/Foodieland/images/authors/guest.png" alt="Jenny Wilson">
+            <div class="author-card__body">
+              <p class="author-card__name">Jenny Wilson</p>
+              <time class="author-card__date" dateTime="2021-10-10">10 October 2021</time>
+            </div>
+          </article>
+        </div>
+        <div class="post-hero__media">
+          <img srcset="/Foodieland/assets/images/12-320x182.jpg 320w, /Foodieland/assets/images/12-400x228.jpg 400w, /Foodieland/assets/images/12-640x365.jpg 640w, /Foodieland/assets/images/12-800x456.jpg 800w, /Foodieland/assets/images/12-1024x584.jpg 1024w, /Foodieland/assets/images/12-1280x730.jpg 1280w, /Foodieland/assets/images/12-1344x768.jpg 1344w" src="/Foodieland/assets/images/12-1344x768.jpg" sizes="(min-width: 1344px) 1344px, 100vw" width="1344" height="768" alt="Fresh culinary herbs prepared for home cooking" decoding="async" loading="lazy">
+        </div>
+      </div>
+      <div class="post-content container">
+        <article>
+          <h2>Start with a few versatile herbs</h2>
+          <p>If you are new to cooking with fresh herbs, start with a small selection such as parsley, basil, cilantro, rosemary and thyme. Each has a distinct character, but all can quickly make everyday dishes more aromatic.</p>
+          <h2>Fresh herbs can change a dish</h2>
+          <p>Soft herbs such as parsley, basil and cilantro are usually best added near the end of cooking so their fresh aroma remains noticeable. Hardier herbs such as rosemary and thyme can be added earlier to infuse sauces, soups and roasted vegetables.</p>
+          <p>Do not be afraid to experiment. A small handful of chopped herbs can brighten pasta, salads, roasted vegetables, eggs and even simple sandwiches.</p>
+        </article>
+      </div>
+      <section class="subscribe container section" aria-labelledby="subscribe">
+        <header class="section__header section__header--vertical">
+          <h2 class="section__title" id="subscribe">Deliciousness to your inbox</h2>
+          <div class="section__description">
+            <p>Get fresh recipes, cooking inspiration, and delicious ideas delivered straight to your inbox. Subscribe and never miss a new recipe from Foodieland.</p>
+          </div>
+        </header>
+        <div class="section__body">
+          <form class="subscribe-form__mail" action="">
+            <div class="form-group">
+              <label for="subscribe-mail">Your email address...</label>
+              <input type="email" name="subscribe-mail" id="subscribe-mail" placeholder="" required="">
+              <button type="submit" aria-label="mail"><span class="icon">
+                  <svg fill="none" stroke="currentColor">
+                    <use href="/Foodieland/assets/images/icons.svg#mail"></use>
+                  </svg>
+                </span></button>
+            </div>
+          </form>
+        </div>
+      </section>
     </main>
     <footer class="footer">
       <div class="footer__main container">

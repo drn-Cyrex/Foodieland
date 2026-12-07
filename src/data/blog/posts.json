@@ -10,10 +10,13 @@
       },
       "author": {
          "name": "Wade Warren",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Wade Warren"
       },
-      "date": "12 November 2021",
+      "date": {
+         "dateTime": "2021-11-12",
+         "label": "12 November 2021"
+      },
       "content": [
          {
             "type": "paragraph",
@@ -48,10 +51,13 @@
       },
       "author": {
          "name": "Wade Warren",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Wade Warren"
       },
-      "date": "10 November 2021",
+      "date": {
+         "dateTime": "2021-11-10",
+         "label": "10 November 2021"
+      },
       "content": [
          {
             "type": "heading",
@@ -110,10 +116,13 @@
       },
       "author": {
          "name": "Dianne Russell",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Dianne Russell"
       },
-      "date": "8 November 2021",
+      "date": {
+         "dateTime": "2021-11-08",
+         "label": "8 November 2021"
+      },
       "content": [
          {
             "type": "paragraph",
@@ -144,10 +153,13 @@
       },
       "author": {
          "name": "Foodieland Team",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Foodieland Team"
       },
-      "date": "5 November 2021",
+      "date": {
+         "dateTime": "2021-11-05",
+         "label": "5 November 2021"
+      },
       "content": [
          {
             "type": "paragraph",
@@ -182,10 +194,13 @@
       },
       "author": {
          "name": "Robert Fox",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Robert Fox"
       },
-      "date": "2 November 2021",
+      "date": {
+         "dateTime": "2021-11-02",
+         "label": "2 November 2021"
+      },
       "content": [
          {
             "type": "heading",
@@ -220,10 +235,13 @@
       },
       "author": {
          "name": "Leslie Alexander",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Leslie Alexander"
       },
-      "date": "30 October 2021",
+      "date": {
+         "dateTime": "2021-10-30",
+         "label": "30 October 2021"
+      },
       "content": [
          {
             "type": "paragraph",
@@ -258,10 +276,13 @@
       },
       "author": {
          "name": "Courtney Henry",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Courtney Henry"
       },
-      "date": "27 October 2021",
+      "date": {
+         "dateTime": "2021-10-27",
+         "label": "27 October 2021"
+      },
       "content": [
          {
             "type": "heading",
@@ -300,10 +321,13 @@
       },
       "author": {
          "name": "Theresa Webb",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Theresa Webb"
       },
-      "date": "24 October 2021",
+      "date": {
+         "dateTime": "2021-10-24",
+         "label": "24 October 2021"
+      },
       "content": [
          {
             "type": "paragraph",
@@ -338,10 +362,13 @@
       },
       "author": {
          "name": "Jerome Bell",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Jerome Bell"
       },
-      "date": "20 October 2021",
+      "date": {
+         "dateTime": "2021-10-20",
+         "label": "20 October 2021"
+      },
       "content": [
          {
             "type": "heading",
@@ -376,10 +403,13 @@
       },
       "author": {
          "name": "Guy Hawkins",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Guy Hawkins"
       },
-      "date": "17 October 2021",
+      "date": {
+         "dateTime": "2021-10-17",
+         "label": "17 October 2021"
+      },
       "content": [
          {
             "type": "paragraph",
@@ -414,10 +444,13 @@
       },
       "author": {
          "name": "Annette Black",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Annette Black"
       },
-      "date": "14 October 2021",
+      "date": {
+         "dateTime": "2021-10-14",
+         "label": "14 October 2021"
+      },
       "content": [
          {
             "type": "heading",
@@ -452,10 +485,13 @@
       },
       "author": {
          "name": "Jenny Wilson",
-         "image": "/src/assets/images/guest.png",
+         "image": "/images/authors/guest.png",
          "alt": "Jenny Wilson"
       },
-      "date": "10 October 2021",
+      "date": {
+         "dateTime": "2021-10-10",
+         "label": "10 October 2021"
+      },
       "content": [
          {
             "type": "heading",

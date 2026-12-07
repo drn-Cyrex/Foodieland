@@ -65,12 +65,52 @@
       </div>
     </header>
     <main class="main">
-      <main>
-        <h1>Simple Meals That Actually Taste Amazing</h1>
-        <p>You don&#x27;t need complicated techniques to make food that tastes great. Here are some simple ideas to try.</p>
-        <p>24 October 2021</p>
-        <p>Theresa Webb</p>
-      </main>
+      <div class="post-hero container">
+        <div class="post-hero__content">
+          <h1 class="post-hero__title">Simple Meals That Actually Taste Amazing</h1>
+          <p class="post-hero__description">You don&#x27;t need complicated techniques to make food that tastes great. Here are some simple ideas to try.</p>
+          <article class="author-card">
+            <img class="author-card__image" src="/Foodieland/images/authors/guest.png" alt="Theresa Webb">
+            <div class="author-card__body">
+              <p class="author-card__name">Theresa Webb</p>
+              <time class="author-card__date" dateTime="2021-10-24">24 October 2021</time>
+            </div>
+          </article>
+        </div>
+        <div class="post-hero__media">
+          <img srcset="/Foodieland/assets/images/8-320x182.jpg 320w, /Foodieland/assets/images/8-400x228.jpg 400w, /Foodieland/assets/images/8-640x365.jpg 640w, /Foodieland/assets/images/8-800x456.jpg 800w, /Foodieland/assets/images/8-1024x584.jpg 1024w, /Foodieland/assets/images/8-1280x730.jpg 1280w, /Foodieland/assets/images/8-1344x768.jpg 1344w" src="/Foodieland/assets/images/8-1344x768.jpg" sizes="(min-width: 1344px) 1344px, 100vw" width="1344" height="768" alt="Simple flavorful homemade meal prepared in a home kitchen" decoding="async" loading="lazy">
+        </div>
+      </div>
+      <div class="post-content container">
+        <article>
+          <p>Great home cooking is often about getting a few basic things right rather than using complicated techniques. Fresh ingredients, proper seasoning and enough heat can transform an otherwise simple meal.</p>
+          <h2>Keep the ingredients simple</h2>
+          <p>Choose ingredients that already have plenty of natural flavor. Ripe tomatoes, fresh herbs, good olive oil, seasonal vegetables and properly cooked grains can form the foundation of an impressive meal.</p>
+          <h2>Build flavor as you cook</h2>
+          <p>Season gradually instead of waiting until the very end. Browning vegetables, toasting spices and finishing a dish with something acidic can add depth without requiring a complicated recipe.</p>
+        </article>
+      </div>
+      <section class="subscribe container section" aria-labelledby="subscribe">
+        <header class="section__header section__header--vertical">
+          <h2 class="section__title" id="subscribe">Deliciousness to your inbox</h2>
+          <div class="section__description">
+            <p>Get fresh recipes, cooking inspiration, and delicious ideas delivered straight to your inbox. Subscribe and never miss a new recipe from Foodieland.</p>
+          </div>
+        </header>
+        <div class="section__body">
+          <form class="subscribe-form__mail" action="">
+            <div class="form-group">
+              <label for="subscribe-mail">Your email address...</label>
+              <input type="email" name="subscribe-mail" id="subscribe-mail" placeholder="" required="">
+              <button type="submit" aria-label="mail"><span class="icon">
+                  <svg fill="none" stroke="currentColor">
+                    <use href="/Foodieland/assets/images/icons.svg#mail"></use>
+                  </svg>
+                </span></button>
+            </div>
+          </form>
+        </div>
+      </section>
     </main>
     <footer class="footer">
       <div class="footer__main container">

@@ -65,12 +65,51 @@
       </div>
     </header>
     <main class="main">
-      <main>
-        <h1>Plantain and Pinto Stew with Aji Verde</h1>
-        <p>A comforting plantain and pinto bean stew served with a fresh and vibrant Aji Verde sauce.</p>
-        <p>8 November 2021</p>
-        <p>Dianne Russell</p>
-      </main>
+      <div class="post-hero container">
+        <div class="post-hero__content">
+          <h1 class="post-hero__title">Plantain and Pinto Stew with Aji Verde</h1>
+          <p class="post-hero__description">A comforting plantain and pinto bean stew served with a fresh and vibrant Aji Verde sauce.</p>
+          <article class="author-card">
+            <img class="author-card__image" src="/Foodieland/images/authors/guest.png" alt="Dianne Russell">
+            <div class="author-card__body">
+              <p class="author-card__name">Dianne Russell</p>
+              <time class="author-card__date" dateTime="2021-11-08">8 November 2021</time>
+            </div>
+          </article>
+        </div>
+        <div class="post-hero__media">
+          <img srcset="/Foodieland/assets/images/3-320x182.jpg 320w, /Foodieland/assets/images/3-400x228.jpg 400w, /Foodieland/assets/images/3-640x365.jpg 640w, /Foodieland/assets/images/3-800x456.jpg 800w, /Foodieland/assets/images/3-1024x584.jpg 1024w, /Foodieland/assets/images/3-1280x730.jpg 1280w, /Foodieland/assets/images/3-1344x768.jpg 1344w" src="/Foodieland/assets/images/3-1344x768.jpg" sizes="(min-width: 1344px) 1344px, 100vw" width="1344" height="768" alt="Plantain and pinto bean stew served with Aji Verde" decoding="async" loading="lazy">
+        </div>
+      </div>
+      <div class="post-content container">
+        <article>
+          <p>This hearty stew brings together sweet ripe plantains, creamy pinto beans and a rich tomato-based broth. The combination is comforting without feeling heavy, while the bright Aji Verde adds freshness, acidity and a gentle kick of heat.</p>
+          <h2>A comforting combination of flavors</h2>
+          <p>The key is allowing the plantains to soften without losing their shape. Pinto beans add body to the stew, while onion, garlic and warm spices create a deep savory base. A spoonful of Aji Verde just before serving brings everything together.</p>
+          <p>For the best texture, let the stew simmer gently rather than boiling it aggressively. Serve it with rice or warm bread and finish with fresh herbs, lime and plenty of Aji Verde.</p>
+        </article>
+      </div>
+      <section class="subscribe container section" aria-labelledby="subscribe">
+        <header class="section__header section__header--vertical">
+          <h2 class="section__title" id="subscribe">Deliciousness to your inbox</h2>
+          <div class="section__description">
+            <p>Get fresh recipes, cooking inspiration, and delicious ideas delivered straight to your inbox. Subscribe and never miss a new recipe from Foodieland.</p>
+          </div>
+        </header>
+        <div class="section__body">
+          <form class="subscribe-form__mail" action="">
+            <div class="form-group">
+              <label for="subscribe-mail">Your email address...</label>
+              <input type="email" name="subscribe-mail" id="subscribe-mail" placeholder="" required="">
+              <button type="submit" aria-label="mail"><span class="icon">
+                  <svg fill="none" stroke="currentColor">
+                    <use href="/Foodieland/assets/images/icons.svg#mail"></use>
+                  </svg>
+                </span></button>
+            </div>
+          </form>
+        </div>
+      </section>
     </main>
     <footer class="footer">
       <div class="footer__main container">

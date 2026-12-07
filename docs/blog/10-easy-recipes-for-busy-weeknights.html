@@ -65,12 +65,52 @@
       </div>
     </header>
     <main class="main">
-      <main>
-        <h1>10 Easy Recipes for Busy Weeknights</h1>
-        <p>Quick and satisfying recipes for evenings when you want something delicious without spending hours in the kitchen.</p>
-        <p>2 November 2021</p>
-        <p>Robert Fox</p>
-      </main>
+      <div class="post-hero container">
+        <div class="post-hero__content">
+          <h1 class="post-hero__title">10 Easy Recipes for Busy Weeknights</h1>
+          <p class="post-hero__description">Quick and satisfying recipes for evenings when you want something delicious without spending hours in the kitchen.</p>
+          <article class="author-card">
+            <img class="author-card__image" src="/Foodieland/images/authors/guest.png" alt="Robert Fox">
+            <div class="author-card__body">
+              <p class="author-card__name">Robert Fox</p>
+              <time class="author-card__date" dateTime="2021-11-02">2 November 2021</time>
+            </div>
+          </article>
+        </div>
+        <div class="post-hero__media">
+          <img srcset="/Foodieland/assets/images/5-320x182.jpg 320w, /Foodieland/assets/images/5-400x228.jpg 400w, /Foodieland/assets/images/5-640x365.jpg 640w, /Foodieland/assets/images/5-800x456.jpg 800w, /Foodieland/assets/images/5-1024x584.jpg 1024w, /Foodieland/assets/images/5-1280x730.jpg 1280w, /Foodieland/assets/images/5-1344x768.jpg 1344w" src="/Foodieland/assets/images/5-1344x768.jpg" sizes="(min-width: 1344px) 1344px, 100vw" width="1344" height="768" alt="Quick and easy homemade weeknight dinners" decoding="async" loading="lazy">
+        </div>
+      </div>
+      <div class="post-content container">
+        <article>
+          <h2>Why simple recipes matter</h2>
+          <p>A busy evening does not have to mean skipping a proper dinner. The best weeknight recipes use a small number of reliable ingredients and focus on techniques that deliver plenty of flavor without creating extra work.</p>
+          <h2>Recipes that save time</h2>
+          <p>Keep a few flexible ingredients in your kitchen, such as eggs, pasta, canned beans, rice and seasonal vegetables. They can quickly become stir-fries, pasta dishes, grain bowls, soups or simple roasted dinners depending on what you have available.</p>
+          <p>Another useful trick is preparing one component ahead of time. A batch of cooked grains, roasted vegetables or a simple sauce can turn into several different meals throughout the week.</p>
+        </article>
+      </div>
+      <section class="subscribe container section" aria-labelledby="subscribe">
+        <header class="section__header section__header--vertical">
+          <h2 class="section__title" id="subscribe">Deliciousness to your inbox</h2>
+          <div class="section__description">
+            <p>Get fresh recipes, cooking inspiration, and delicious ideas delivered straight to your inbox. Subscribe and never miss a new recipe from Foodieland.</p>
+          </div>
+        </header>
+        <div class="section__body">
+          <form class="subscribe-form__mail" action="">
+            <div class="form-group">
+              <label for="subscribe-mail">Your email address...</label>
+              <input type="email" name="subscribe-mail" id="subscribe-mail" placeholder="" required="">
+              <button type="submit" aria-label="mail"><span class="icon">
+                  <svg fill="none" stroke="currentColor">
+                    <use href="/Foodieland/assets/images/icons.svg#mail"></use>
+                  </svg>
+                </span></button>
+            </div>
+          </form>
+        </div>
+      </section>
     </main>
     <footer class="footer">
       <div class="footer__main container">

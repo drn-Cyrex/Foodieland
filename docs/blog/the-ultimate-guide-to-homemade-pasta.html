@@ -65,12 +65,53 @@
       </div>
     </header>
     <main class="main">
-      <main>
-        <h1>The Ultimate Guide to Homemade Pasta</h1>
-        <p>Everything you need to know about making fresh pasta at home, from dough to the final dish.</p>
-        <p>27 October 2021</p>
-        <p>Courtney Henry</p>
-      </main>
+      <div class="post-hero container">
+        <div class="post-hero__content">
+          <h1 class="post-hero__title">The Ultimate Guide to Homemade Pasta</h1>
+          <p class="post-hero__description">Everything you need to know about making fresh pasta at home, from dough to the final dish.</p>
+          <article class="author-card">
+            <img class="author-card__image" src="/Foodieland/images/authors/guest.png" alt="Courtney Henry">
+            <div class="author-card__body">
+              <p class="author-card__name">Courtney Henry</p>
+              <time class="author-card__date" dateTime="2021-10-27">27 October 2021</time>
+            </div>
+          </article>
+        </div>
+        <div class="post-hero__media">
+          <img srcset="/Foodieland/assets/images/7-320x182.jpg 320w, /Foodieland/assets/images/7-400x228.jpg 400w, /Foodieland/assets/images/7-640x365.jpg 640w, /Foodieland/assets/images/7-800x456.jpg 800w, /Foodieland/assets/images/7-1024x584.jpg 1024w, /Foodieland/assets/images/7-1280x730.jpg 1280w, /Foodieland/assets/images/7-1344x768.jpg 1344w" src="/Foodieland/assets/images/7-1344x768.jpg" sizes="(min-width: 1344px) 1344px, 100vw" width="1344" height="768" alt="Fresh homemade pasta being prepared in a kitchen" decoding="async" loading="lazy">
+        </div>
+      </div>
+      <div class="post-content container">
+        <article>
+          <h2>Start with the right dough</h2>
+          <p>Homemade pasta begins with a simple combination of flour and eggs, but the texture depends on how you work the dough. Knead it until smooth and elastic, then give it enough time to rest before rolling.</p>
+          <h2>Roll and shape the pasta</h2>
+          <p>Roll the dough gradually rather than trying to reach the final thickness in one pass. Once it is thin and even, cut it into ribbons for a simple pasta dinner or use it to make filled shapes such as ravioli.</p>
+          <h2>Finish with a simple sauce</h2>
+          <p>Fresh pasta cooks quickly, so prepare your sauce before dropping the pasta into boiling water. A simple tomato sauce, brown butter with herbs or garlic and olive oil can be enough to let the texture of the homemade pasta shine.</p>
+        </article>
+      </div>
+      <section class="subscribe container section" aria-labelledby="subscribe">
+        <header class="section__header section__header--vertical">
+          <h2 class="section__title" id="subscribe">Deliciousness to your inbox</h2>
+          <div class="section__description">
+            <p>Get fresh recipes, cooking inspiration, and delicious ideas delivered straight to your inbox. Subscribe and never miss a new recipe from Foodieland.</p>
+          </div>
+        </header>
+        <div class="section__body">
+          <form class="subscribe-form__mail" action="">
+            <div class="form-group">
+              <label for="subscribe-mail">Your email address...</label>
+              <input type="email" name="subscribe-mail" id="subscribe-mail" placeholder="" required="">
+              <button type="submit" aria-label="mail"><span class="icon">
+                  <svg fill="none" stroke="currentColor">
+                    <use href="/Foodieland/assets/images/icons.svg#mail"></use>
+                  </svg>
+                </span></button>
+            </div>
+          </form>
+        </div>
+      </section>
     </main>
     <footer class="footer">
       <div class="footer__main container">

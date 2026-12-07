@@ -65,12 +65,52 @@
       </div>
     </header>
     <main class="main">
-      <main>
-        <h1>Crochet Projects for Noodle Lovers</h1>
-        <p>Creative crochet projects inspired by food, comfort and everything we love about a cozy kitchen.</p>
-        <p>12 November 2021</p>
-        <p>Wade Warren</p>
-      </main>
+      <div class="post-hero container">
+        <div class="post-hero__content">
+          <h1 class="post-hero__title">Crochet Projects for Noodle Lovers</h1>
+          <p class="post-hero__description">Creative crochet projects inspired by food, comfort and everything we love about a cozy kitchen.</p>
+          <article class="author-card">
+            <img class="author-card__image" src="/Foodieland/images/authors/guest.png" alt="Wade Warren">
+            <div class="author-card__body">
+              <p class="author-card__name">Wade Warren</p>
+              <time class="author-card__date" dateTime="2021-11-12">12 November 2021</time>
+            </div>
+          </article>
+        </div>
+        <div class="post-hero__media">
+          <img srcset="/Foodieland/assets/images/1-320x182.jpg 320w, /Foodieland/assets/images/1-400x228.jpg 400w, /Foodieland/assets/images/1-640x365.jpg 640w, /Foodieland/assets/images/1-800x456.jpg 800w, /Foodieland/assets/images/1-1024x584.jpg 1024w, /Foodieland/assets/images/1-1280x730.jpg 1280w, /Foodieland/assets/images/1-1344x768.jpg 1344w" src="/Foodieland/assets/images/1-1344x768.jpg" sizes="(min-width: 1344px) 1344px, 100vw" width="1344" height="768" alt="Crochet food-inspired projects for noodle lovers" decoding="async" loading="lazy">
+        </div>
+      </div>
+      <div class="post-content container">
+        <article>
+          <p>Food and crochet have more in common than you might expect. Both are creative, comforting and perfect for slowing down after a busy day. If you love noodles, cozy kitchens and handmade projects, these playful crochet ideas are a fun way to bring your favorite foods into your home.</p>
+          <h2>Creative ideas for food lovers</h2>
+          <p>Try making colorful noodle bowls, tiny ramen toppings or a set of crocheted vegetables for your kitchen shelf. Simple shapes work especially well for beginners, while more experienced crocheters can experiment with different textures and detailed toppings.</p>
+          <h2>Simple projects to enjoy at home</h2>
+          <p>Start with one small project and choose colors inspired by your favorite dish. A handmade bowl of noodles can become a playful decoration, a gift for a food-loving friend or simply a cheerful reminder that hobbies do not always have to be practical.</p>
+        </article>
+      </div>
+      <section class="subscribe container section" aria-labelledby="subscribe">
+        <header class="section__header section__header--vertical">
+          <h2 class="section__title" id="subscribe">Deliciousness to your inbox</h2>
+          <div class="section__description">
+            <p>Get fresh recipes, cooking inspiration, and delicious ideas delivered straight to your inbox. Subscribe and never miss a new recipe from Foodieland.</p>
+          </div>
+        </header>
+        <div class="section__body">
+          <form class="subscribe-form__mail" action="">
+            <div class="form-group">
+              <label for="subscribe-mail">Your email address...</label>
+              <input type="email" name="subscribe-mail" id="subscribe-mail" placeholder="" required="">
+              <button type="submit" aria-label="mail"><span class="icon">
+                  <svg fill="none" stroke="currentColor">
+                    <use href="/Foodieland/assets/images/icons.svg#mail"></use>
+                  </svg>
+                </span></button>
+            </div>
+          </form>
+        </div>
+      </section>
     </main>
     <footer class="footer">
       <div class="footer__main container">

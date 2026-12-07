@@ -1,4 +1,7 @@
 import { getAllPosts } from "@/api/blog"
+import BlogPostContent from "@/sections/BlogPostContent/BlogPostContent"
+import BlogPostHero from "@/sections/BlogPostHero/BlogPostHero"
+import Subscribe from "@/sections/Subscribe/Subscribe"
 
 export const getStaticData = async () => {
    const posts = getAllPosts()
@@ -15,14 +18,10 @@ export const getStaticData = async () => {
 
 export default function BlogPost({ post }) {
    return (
-      <main>
-         <h1>{post.title}</h1>
-
-         <p>{post.description}</p>
-
-         <p>{post.date}</p>
-
-         <p>{post.author.name}</p>
-      </main>
+      <>
+         <BlogPostHero post={post}/>
+         <BlogPostContent post={post}/>
+         <Subscribe/>
+      </>
    )
 }
