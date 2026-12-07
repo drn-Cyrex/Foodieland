@@ -1,5 +1,5 @@
-import { Image } from "minista"
 import "./BlogCard.scss"
+import { Image } from "minista"
 
 const BlogCard = (props) => {
 

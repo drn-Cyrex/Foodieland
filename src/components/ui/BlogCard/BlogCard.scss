@@ -34,7 +34,6 @@
    box-shadow: -20px 0 0 var(--color-black-light);
    background: linear-gradient(to right, var(--color-black-light), transparent);
    text-wrap: balance;
-   transition: background-color 0.5s ease;
 
    h3 {
       font-weight: 600;
@@ -55,9 +54,17 @@
       padding-block: 5px;
       padding-inline: 20px;
       border-radius: var(--radius);
+      border: 1px solid transparent;
       background-color: var(--color-accent-bg);
       letter-spacing: 0.1em;
-      transition: 0.5s ease;
+      transition:
+         border 0.5s ease,
+         background-color 0.5s ease;
+
+      @include hover {
+         background-color: transparent;
+         border: 1px solid var(--color-accent-bg);
+      }
    }
 }
 

@@ -4,7 +4,6 @@ import clsx from 'clsx'
 import Icon from '../Icon/Icon'
 import AuthorCard from '../AuthorCard/AuthorCard'
 import Button from '../Button/Button'
-import getAssetUrl from '@/utils/getAssetUrl'
 
 const HeroContent = (props) => {
 
