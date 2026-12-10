@@ -1,6 +1,7 @@
 import './BlogPostHero.scss'
 import { Image } from 'minista'
 import AuthorCard from '@/components/ui/AuthorCard/AuthorCard'
+import RecipeBanner from '@/components/ui/RecipeBanner/RecipeBanner'
 
 
 const BlogPostHero = ({ post }) => {
@@ -23,12 +24,11 @@ const BlogPostHero = ({ post }) => {
          </div>
          <div className='post-hero__media'>
             <Image
-
                src={post.image.src}
                alt={post.image.alt}
             />
+            <RecipeBanner mode='mini' />
          </div>
-
       </div>
    )
 }

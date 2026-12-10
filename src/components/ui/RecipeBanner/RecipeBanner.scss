@@ -1,30 +1,30 @@
-.recipe-banner {
+.recipe__banner {
    position: relative;
    min-height: 200px;
-   padding: 16px;
    display: flex;
    flex-direction: column;
    justify-content: space-between;
    align-items: center;
    border: 1px solid oklch(0.5054 0.081 160.43);
    background: radial-gradient(
-      oklch(0.5054 0.081 160.43 /75%),
-      oklch(0.3668 0.0533 170.87 /50%)
+      oklch(0.5054 0.081 160.43 / 75%),
+      oklch(0.3668 0.0533 170.87 / 50%)
    );
 }
 
-.recipe-banner h3 {
+.recipe__banner h3 {
    position: relative;
    z-index: 10;
    text-align: center;
    color: var(--color-black);
    font-family: "Lobster", sans-serif;
    font-weight: 400;
-   font-size: fluid(40, 30, desktop, mobile);
+   font-size: fluid(32, 24, desktop, mobile);
+   letter-spacing: 0em;
    transition: 0.5s ease-out;
 }
 
-.recipe-banner {
+.recipe__banner {
    @include hover($mobile-active: false, $touch-fallback: true) {
       h3 {
          color: var(--color-title-hover);
@@ -32,7 +32,7 @@
    }
 }
 
-.recipe-banner span {
+.recipe__banner span {
    position: relative;
    z-index: 10;
    color: var(--color-dim);
@@ -42,31 +42,111 @@
    letter-spacing: -0.02em;
 }
 
-.recipe-banner img {
+.recipe__banner > img {
    position: absolute;
-   height: fluid(150, 125, desktop, mobile);
-   width: fluid(150, 125, desktop, mobile);
-   top: 55%;
+   height: fluid(150, 100, desktop, mobile);
+   width: fluid(150, 100, desktop, mobile);
+   top: 50%;
    left: 50%;
    translate: -50% -50%;
    transform: rotate(0);
    filter: drop-shadow(0 0 10px var(--color-black));
    animation: rotate-image 60s linear infinite;
-
-   @include hover {
-   }
 }
 
-.recipe-banner {
+.recipe__banner {
    @include hover($mobile-active: false, $touch-fallback: true) {
-      img {
+      > img {
          animation-play-state: paused;
       }
    }
 }
 
+/* ========================================
+   MINI
+   ======================================== */
+.recipe__banner.recipe__banner-mini {
+   position: absolute;
+   left: fluid(-100, -75, desktop, mobile);
+   bottom: fluid(-100, -75, desktop, mobile);
+   width: fluid(200, 150, desktop, mobile);
+   height: fluid(200, 150, desktop, mobile);
+   min-width: 0;
+   min-height: 0;
+   aspect-ratio: 1;
+   display: grid;
+   place-items: center;
+   border-radius: 50%;
+   backdrop-filter: blur(15px);
+   overflow: visible;
+}
+
+/* Circular text */
+.recipe__banner-mini .recipe__banner-text {
+   position: absolute;
+   inset: 0;
+   width: 100%;
+   height: 100%;
+   overflow: visible;
+   animation: rotate-text 60s linear infinite;
+}
+
+.recipe__banner-mini .recipe__banner-text text {
+   fill: var(--color-black);
+   font-family: var(--font-display);
+   font-size: 13px;
+   font-weight: 400;
+   letter-spacing: 0.05em;
+   text-transform: uppercase;
+}
+
+/* Center image */
+.recipe__banner-mini .recipe__banner-image {
+   height: fluid(125, 100, desktop, mobile);
+   width: fluid(125, 100, desktop, mobile);
+   object-fit: contain;
+
+}
+
+/* Mini doesn't use the normal banner content */
+.recipe__banner-mini h3,
+.recipe__banner-mini span {
+   display: none;
+}
+
+/* ========================================
+   HOVER
+   ======================================== */
+
+.recipe__banner {
+   @include hover($mobile-active: false, $touch-fallback: true) {
+      .recipe__banner-image {
+         animation-play-state: paused;
+      }
+      .recipe__banner-text {
+         animation-play-state: paused;
+      }
+   }
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+
 @keyframes rotate-image {
+   from {
+      transform: rotate(0deg);
+   }
    to {
       transform: rotate(360deg);
+   }
+}
+
+@keyframes rotate-text {
+   from {
+      transform: rotate(0deg);
+   }
+   to {
+      transform: rotate(-360deg);
    }
 }
