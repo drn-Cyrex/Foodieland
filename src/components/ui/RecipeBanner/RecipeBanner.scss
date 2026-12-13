@@ -78,6 +78,10 @@
    place-items: center;
    border-radius: 50%;
    backdrop-filter: blur(15px);
+   background: radial-gradient(
+      oklch(0.5054 0.081 160.43 /1),
+      oklch(0.3668 0.0533 170.87 /1)
+   );
    overflow: visible;
 }
 
@@ -92,7 +96,7 @@
 }
 
 .recipe__banner-mini .recipe__banner-text text {
-   fill: var(--color-black);
+   fill: var(--color-white);
    font-family: var(--font-display);
    font-size: 13px;
    font-weight: 400;
@@ -105,7 +109,6 @@
    height: fluid(125, 100, desktop, mobile);
    width: fluid(125, 100, desktop, mobile);
    object-fit: contain;
-
 }
 
 /* Mini doesn't use the normal banner content */

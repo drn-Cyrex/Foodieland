@@ -18,10 +18,10 @@ export const getStaticData = async () => {
 
 export default function BlogPost({ post }) {
    return (
-      <>
-         <BlogPostHero post={post}/>
-         <BlogPostContent post={post}/>
-         <Subscribe/>
-      </>
+      <div className="post-page">
+         <BlogPostHero post={post} />
+         <BlogPostContent post={post} />
+         <Subscribe lightSubscribe='light' lightField />
+      </div>
    )
 }

@@ -9,8 +9,6 @@
    padding-inline: var(--container-padding);
 }
 
-
-
 .visually-hidden {
    @include visually-hidden;
 }
@@ -41,4 +39,8 @@
 
 .no-scroll {
    overflow: hidden;
+}
+
+.post-page {
+   background-color: var(--post-bg);
 }

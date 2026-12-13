@@ -18,16 +18,33 @@
    text-wrap: balance;
 }
 
+.post-label {
+   font-family: var(--post-font-body);
+   font-size: var(--post-label-size);
+   font-weight: 600;
+   line-height: 1.2;
+   letter-spacing: 0.18em;
+   text-transform: uppercase;
+   color: var(--post-accent);
+}
+
 .post-hero__title {
-   font-family: var(--font-display);
-   font-size: fluid(82, 32, desktop, mobile);
-   font-weight: 400;
-   line-height: 0.9;
+   font-family: var(--post-font-display);
+   font-size: var(--post-title-size);
+   font-weight: 500;
+   line-height: var(--post-title-line-height);
    letter-spacing: -0.035em;
+   text-wrap: balance;
 }
 
 .post-hero__description {
+   max-width: 520px;
+   font-family: var(--post-font-body);
+   font-size: clamp(15px, 1.15vw, 18px);
+   font-weight: 400;
    line-height: 1.5;
+   color: var(--post-muted);
+   text-wrap: balance;
 }
 
 .post-hero__media {

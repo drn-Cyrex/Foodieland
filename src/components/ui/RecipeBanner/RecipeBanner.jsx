@@ -1,5 +1,5 @@
-import clsx from 'clsx'
 import './RecipeBanner.scss'
+import clsx from 'clsx'
 import { Image } from 'minista'
 
 const RecipeBanner = (props) => {

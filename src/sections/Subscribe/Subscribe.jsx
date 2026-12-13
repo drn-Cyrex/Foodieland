@@ -1,11 +1,19 @@
 import "./Subscribe.scss"
 import Field from "@/components/ui/Field/Field"
 import Section from "@/layouts/Section/Section"
+import clsx from "clsx"
 
-const Subscribe = () => {
+const Subscribe = (props) => {
+   const {
+      lightSubscribe,
+      lightField
+   } = props
+
    return (
       <Section
-         className="subscribe container"
+         className={clsx('subscribe container',
+            lightSubscribe && `subscribe--${lightSubscribe}`
+         )}
          title="Deliciousness to your inbox"
          titleId="subscribe"
          description="Get fresh recipes, cooking inspiration, and delicious ideas delivered straight to your inbox. Subscribe and never miss a new recipe from Foodieland."
@@ -14,6 +22,7 @@ const Subscribe = () => {
 
          <form className="subscribe-form__mail" action="">
             <Field
+               lightField={lightField}
                label="Your email address..."
                type="email"
                name="subscribe-mail"

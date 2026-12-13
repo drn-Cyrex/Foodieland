@@ -68,3 +68,13 @@ a {
       }
    }
 }
+
+.post-page {
+   font-family: var(--post-font-body);
+   color: var(--post-text);
+
+   p {
+      font-family: var(--post-font-body);
+      color: var(--post-text);
+   }
+}

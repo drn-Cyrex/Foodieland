@@ -1,5 +1,6 @@
 import './Field.scss'
 import Icon from '../Icon/Icon'
+import clsx from 'clsx'
 
 const Field = (props) => {
 
@@ -10,10 +11,11 @@ const Field = (props) => {
       id,
       ariaLabel,
       iconName,
+      lightField
    } = props
 
    return (
-      <div className="form-group">
+      <div className={clsx("form-group", lightField && `form-group--${lightField}`)}>
 
          <label htmlFor={id}>
             {label}

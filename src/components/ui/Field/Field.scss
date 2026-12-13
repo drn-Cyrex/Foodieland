@@ -107,3 +107,7 @@
       color: white;
    }
 }
+
+.form-group.form-group--light {
+   --color-gradient: var(--post-accent);
+}
