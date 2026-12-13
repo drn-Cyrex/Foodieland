@@ -1,6 +1,7 @@
 .form-group {
    --color-gradient: var(--color-accent);
    position: relative;
+   z-index: 10;
    width: fluid(500, 250, desktop, mobile);
    border-radius: var(--radius);
    padding-inline: 10px;
@@ -11,7 +12,7 @@
    &::before {
       content: "";
       position: absolute;
-      z-index: -1;
+      z-index: -10;
       inset: -1px;
       border-radius: inherit;
       background: linear-gradient(
@@ -20,6 +21,15 @@
          transparent 70%
       );
       filter: blur(2px);
+   }
+
+   &::after {
+      content: "";
+      position: absolute;
+      z-index: -5;
+      inset: 0;
+      border-radius: inherit;
+      background: var(--color-bg);
    }
 
    label {
@@ -108,6 +118,6 @@
    }
 }
 
-.form-group.form-group--light {
+.form-group--light {
    --color-gradient: var(--post-accent);
 }

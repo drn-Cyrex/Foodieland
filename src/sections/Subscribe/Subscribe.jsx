@@ -6,12 +6,15 @@ import clsx from "clsx"
 const Subscribe = (props) => {
    const {
       lightSubscribe,
-      lightField
+      lightField,
+      container = true
    } = props
 
    return (
       <Section
-         className={clsx('subscribe container',
+         className={clsx(
+            'subscribe',
+            container && 'container',
             lightSubscribe && `subscribe--${lightSubscribe}`
          )}
          title="Deliciousness to your inbox"

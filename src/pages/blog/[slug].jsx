@@ -21,7 +21,11 @@ export default function BlogPost({ post }) {
       <div className="post-page">
          <BlogPostHero post={post} />
          <BlogPostContent post={post} />
-         <Subscribe lightSubscribe='light' lightField />
+         <Subscribe
+            container={false}
+            lightSubscribe='light'
+            lightField
+         />
       </div>
    )
 }

@@ -15,7 +15,9 @@ const Field = (props) => {
    } = props
 
    return (
-      <div className={clsx("form-group", lightField && `form-group--${lightField}`)}>
+      <div className={clsx("form-group",
+         lightField && `form-group--light`)}
+      >
 
          <label htmlFor={id}>
             {label}

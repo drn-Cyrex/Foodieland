@@ -67,10 +67,10 @@
    ======================================== */
 .recipe__banner.recipe__banner-mini {
    position: absolute;
-   left: fluid(-100, -75, desktop, mobile);
-   bottom: fluid(-100, -75, desktop, mobile);
-   width: fluid(200, 150, desktop, mobile);
-   height: fluid(200, 150, desktop, mobile);
+   left: fluid(-90, -60, desktop, mobile);
+   bottom: fluid(-70, -60, desktop, mobile);
+   width: fluid(175, 125, desktop, mobile);
+   height: fluid(175, 125, desktop, mobile);
    min-width: 0;
    min-height: 0;
    aspect-ratio: 1;
@@ -106,8 +106,8 @@
 
 /* Center image */
 .recipe__banner-mini .recipe__banner-image {
-   height: fluid(125, 100, desktop, mobile);
-   width: fluid(125, 100, desktop, mobile);
+   height: fluid(110, 75, desktop, mobile);
+   width: fluid(110, 75, desktop, mobile);
    object-fit: contain;
 }
 
