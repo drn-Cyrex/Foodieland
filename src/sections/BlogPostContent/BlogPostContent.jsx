@@ -28,7 +28,7 @@ const BlogPostContent = ({ post }) => {
                      >
                         <img
                            src={getAssetUrl(item.src)}
-                           alt={getAssetUrl(item.alt)}
+                           alt={item.alt}
                         />
                      </figure>
                   )
