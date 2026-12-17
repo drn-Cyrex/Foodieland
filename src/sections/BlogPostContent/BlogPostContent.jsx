@@ -1,4 +1,3 @@
-
 import './BlogPostContent.scss'
 
 const BlogPostContent = ({ post }) => {
@@ -6,6 +5,7 @@ const BlogPostContent = ({ post }) => {
       <section className='post-content container'>
          <article>
             {post.content.map((item, index) => {
+               
                if (item.type === 'section') {
                   return (
                      <section className='post-section' key={index}>

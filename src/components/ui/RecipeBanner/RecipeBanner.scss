@@ -67,10 +67,10 @@
    ======================================== */
 .recipe__banner.recipe__banner-mini {
    position: absolute;
-   left: fluid(-90, -60, desktop, mobile);
-   bottom: fluid(-70, -60, desktop, mobile);
-   width: fluid(175, 125, desktop, mobile);
-   height: fluid(175, 125, desktop, mobile);
+   left: -11%;
+   bottom: -11%;
+   width: fluid(155, 125, desktop, mobile);
+   height: fluid(155, 125, desktop, mobile);
    min-width: 0;
    min-height: 0;
    aspect-ratio: 1;
@@ -83,6 +83,11 @@
       oklch(0.3668 0.0533 170.87 /1)
    );
    overflow: visible;
+
+   @include tablet {
+      left: auto;
+      right: -9%;
+   }
 }
 
 /* Circular text */
@@ -106,8 +111,8 @@
 
 /* Center image */
 .recipe__banner-mini .recipe__banner-image {
-   height: fluid(110, 75, desktop, mobile);
-   width: fluid(110, 75, desktop, mobile);
+   height: fluid(110, 90, desktop, mobile);
+   width: fluid(110, 90, desktop, mobile);
    object-fit: contain;
 }
 
@@ -122,7 +127,7 @@
    ======================================== */
 
 .recipe__banner {
-   @include hover($mobile-active: false, $touch-fallback: true) {
+   @include hover($mobile-active: true, $touch-fallback: true) {
       .recipe__banner-image {
          animation-play-state: paused;
       }

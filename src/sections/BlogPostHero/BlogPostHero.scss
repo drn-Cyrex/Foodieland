@@ -30,7 +30,7 @@
 
 .post-hero__title {
    font-family: var(--post-font-display);
-   font-size: var(--post-title-size);
+   font-size: fluid(92, 48, desktop, mobile);
    font-weight: 500;
    line-height: var(--post-title-line-height);
    letter-spacing: -0.035em;
