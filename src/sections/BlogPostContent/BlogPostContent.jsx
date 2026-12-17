@@ -1,11 +1,15 @@
+import getAssetUrl from '@/utils/getAssetUrl'
 import './BlogPostContent.scss'
+import { Image } from 'minista'
+import getAssetUrl from "@/utils/getAssetUrl"
+
 
 const BlogPostContent = ({ post }) => {
    return (
       <section className='post-content container'>
          <article>
             {post.content.map((item, index) => {
-               
+
                if (item.type === 'section') {
                   return (
                      <section className='post-section' key={index}>
@@ -24,9 +28,9 @@ const BlogPostContent = ({ post }) => {
                         className={`post-image post-image--${item.variant}`}
                         key={index}
                      >
-                        <img
-                           src={item.src}
-                           alt={item.alt}
+                        <Image
+                           src={getAssetUrl(item.src)}
+                           alt={getAssetUrl(item.alt)}
                         />
                      </figure>
                   )

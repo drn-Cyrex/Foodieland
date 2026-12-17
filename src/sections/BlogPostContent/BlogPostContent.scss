@@ -1,8 +1,8 @@
 .post-content {
    position: relative;
-   margin-top: 60px;
+   margin-block: fluid(60, 40, desktop, mobile);
    counter-reset: number;
-
+   
    article {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
