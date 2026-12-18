@@ -1,5 +1,6 @@
 import './BlogPostContent.scss'
 import { Image } from 'minista'
+import getAssetUrl from '@/utils/getAssetUrl'
 
 const BlogPostContent = ({ post }) => {
    return (
@@ -29,6 +30,10 @@ const BlogPostContent = ({ post }) => {
                            src={item.src}
                            alt={item.alt}
                         />
+                        {/* <img
+                           src={getAssetUrl(item.src)} 
+                           alt={item.alt}
+                        /> */}
                      </figure>
                   )
                }

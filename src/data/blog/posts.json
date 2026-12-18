@@ -35,7 +35,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/noodle-crochet-01.jpg",
+            "src": "/images/posts/noodle-crochet-01.jpg",
             "alt": "Food-inspired crochet project displayed in a cozy kitchen"
          },
          {
@@ -46,7 +46,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/noodle-crochet-02.jpg",
+            "src": "/images/posts/noodle-crochet-02.jpg",
             "alt": "Detailed handmade crochet food project inspired by noodles"
          },
          {
@@ -96,7 +96,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/professional-chef-01.jpg",
+            "src": "/images/posts/professional-chef-01.jpg",
             "alt": "Professional chef preparing ingredients in a busy restaurant kitchen"
          },
          {
@@ -107,7 +107,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/professional-chef-02.jpg",
+            "src": "/images/posts/professional-chef-02.jpg",
             "alt": "Chef carefully plating a finished dish"
          },
          {
@@ -160,7 +160,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/plantain-stew-01.jpg",
+            "src": "/images/posts/plantain-stew-01.jpg",
             "alt": "Plantain and pinto bean stew served in a rustic bowl with Aji Verde"
          },
          {
@@ -171,7 +171,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/plantain-stew-02.jpg",
+            "src": "/images/posts/plantain-stew-02.jpg",
             "alt": "Fresh Aji Verde, lime and herbs served beside the stew"
          },
          {
@@ -221,7 +221,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/communications-team-01.jpg",
+            "src": "/images/posts/communications-team-01.jpg",
             "alt": "Food editorial team collaborating around a table"
          },
          {
@@ -232,7 +232,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/communications-team-02.jpg",
+            "src": "/images/posts/communications-team-02.jpg",
             "alt": "Editorial notes and food photography on a creative workspace"
          },
          {
@@ -283,7 +283,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/weeknight-recipes-01.jpg",
+            "src": "/images/posts/weeknight-recipes-01.jpg",
             "alt": "Several quick homemade dinners prepared for a busy weeknight"
          },
          {
@@ -294,7 +294,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/weeknight-recipes-02.jpg",
+            "src": "/images/posts/weeknight-recipes-02.jpg",
             "alt": "Simple ingredients arranged for a quick weeknight dinner"
          },
          {
@@ -344,7 +344,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/breakfast-routine-01.jpg",
+            "src": "/images/posts/breakfast-routine-01.jpg",
             "alt": "Fresh balanced breakfast arranged on a bright kitchen table"
          },
          {
@@ -355,7 +355,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/breakfast-routine-02.jpg",
+            "src": "/images/posts/breakfast-routine-02.jpg",
             "alt": "Overnight oats, fresh fruit and breakfast ingredients prepared in advance"
          },
          {
@@ -405,7 +405,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/homemade-pasta-01.jpg",
+            "src": "/images/posts/homemade-pasta-01.jpg",
             "alt": "Fresh pasta dough being kneaded on a wooden kitchen counter"
          },
          {
@@ -416,7 +416,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/homemade-pasta-02.jpg",
+            "src": "/images/posts/homemade-pasta-02.jpg",
             "alt": "Freshly cut homemade pasta ribbons ready to cook"
          },
          {
@@ -466,7 +466,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/simple-meals-01.jpg",
+            "src": "/images/posts/simple-meals-01.jpg",
             "alt": "Simple flavorful homemade meal prepared with fresh ingredients"
          },
          {
@@ -477,7 +477,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/simple-meals-02.jpg",
+            "src": "/images/posts/simple-meals-02.jpg",
             "alt": "Fresh herbs, olive oil and simple ingredients beside a homemade meal"
          },
          {
@@ -527,7 +527,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/kitchen-essentials-01.jpg",
+            "src": "/images/posts/kitchen-essentials-01.jpg",
             "alt": "Essential kitchen tools arranged neatly on a wooden counter"
          },
          {
@@ -538,7 +538,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/kitchen-essentials-02.jpg",
+            "src": "/images/posts/kitchen-essentials-02.jpg",
             "alt": "Chef's knife, wooden spoon and everyday kitchen utensils"
          },
          {
@@ -588,7 +588,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/restaurant-style-01.jpg",
+            "src": "/images/posts/restaurant-style-01.jpg",
             "alt": "Elegant restaurant-style dish being prepared in a home kitchen"
          },
          {
@@ -599,7 +599,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/restaurant-style-02.jpg",
+            "src": "/images/posts/restaurant-style-02.jpg",
             "alt": "Final plating detail with herbs and sauce"
          },
          {
@@ -648,7 +648,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/weekend-dinner-01.jpg",
+            "src": "/images/posts/weekend-dinner-01.jpg",
             "alt": "Inviting weekend dinner table filled with homemade dishes"
          },
          {
@@ -659,7 +659,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/weekend-dinner-02.jpg",
+            "src": "/images/posts/weekend-dinner-02.jpg",
             "alt": "Small shared dessert and fresh fruit at the end of a weekend dinner"
          },
          {
@@ -709,7 +709,7 @@
          {
             "type": "image",
             "variant": "large",
-            "src": "/src/assets/images/blog/posts/fresh-herbs-01.jpg",
+            "src": "/images/posts/fresh-herbs-01.jpg",
             "alt": "Fresh culinary herbs arranged on a kitchen counter"
          },
          {
@@ -720,7 +720,7 @@
          {
             "type": "image",
             "variant": "small",
-            "src": "/src/assets/images/blog/posts/fresh-herbs-02.jpg",
+            "src": "/images/posts/fresh-herbs-02.jpg",
             "alt": "Fresh basil, parsley and rosemary ready to be added to a dish"
          },
          {
