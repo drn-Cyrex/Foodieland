@@ -13,6 +13,7 @@ const ChefPromo = () => {
          description="You don’t need to be a professional chef to make something delicious. Find inspiring recipes, try new flavors, and enjoy the simple pleasure of cooking at home."
          linkLabel='Learn More'
          titleEffect
+         linkPage="blog/full-guide-to-becoming-a-professional-chef"
       >
          <div className='chef-wrapper'>
             <Image className='chef-promo__image-cook'

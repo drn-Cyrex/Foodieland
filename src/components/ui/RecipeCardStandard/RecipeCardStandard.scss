@@ -3,6 +3,7 @@
    transform: translateY(20px) scale(0.9);
    opacity: 0;
    height: fit-content;
+   inline-size: fluid(620, 280, desktop, mobile);
    border-radius: var(--radius);
    background-position-y: center;
    background-position-x: fluid(20, 0, desktop, mobile);
@@ -34,7 +35,6 @@
 
 .rcp-card-standard a {
    width: 100%;
-   min-width: fluid(620, 280, desktop, mobile);
    padding: fluid(20, 15, desktop, mobile);
    display: flex;
    flex-direction: column;

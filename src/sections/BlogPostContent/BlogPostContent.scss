@@ -1,37 +1,8 @@
 .post-content {
    position: relative;
-   margin-block: fluid(70, 40, desktop, mobile);
+   padding-block: fluid(70, 40, desktop, mobile);
    counter-reset: number;
-   isolation: isolate;
-
    // Warm paper atmosphere
-   &::before {
-      content: '';
-      position: absolute;
-      z-index: -1;
-      inset: -120px -10% -180px;
-
-      background:
-         radial-gradient(
-            ellipse 55% 35% at 78% 8%,
-            rgba(194, 165, 119, 0.13),
-            transparent 70%
-         ),
-         radial-gradient(
-            ellipse 45% 32% at 15% 48%,
-            rgba(181, 157, 119, 0.08),
-            transparent 72%
-         ),
-         linear-gradient(
-            to bottom,
-            rgba(255, 255, 255, 0.08) 0%,
-            rgba(244, 238, 225, 0.02) 45%,
-            rgba(215, 201, 178, 0.07) 100%
-         );
-
-      pointer-events: none;
-   }
-
    article {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -132,7 +103,6 @@
    grid-column: 1;
 }
 
-
 /* Editorial quote */
 
 .post-quote {
@@ -176,33 +146,30 @@
    }
 }
 
-
 /* Mobile */
 
 @media (max-width: 767px) {
    .post-content {
-      margin-block: 40px;
+      // &::before {
+      //    inset: -60px -15% -100px;
 
-      &::before {
-         inset: -60px -15% -100px;
-
-         background:
-            radial-gradient(
-               ellipse 85% 25% at 75% 4%,
-               rgba(194, 165, 119, 0.11),
-               transparent 70%
-            ),
-            radial-gradient(
-               ellipse 75% 25% at 20% 48%,
-               rgba(181, 157, 119, 0.06),
-               transparent 72%
-            ),
-            linear-gradient(
-               to bottom,
-               rgba(255, 255, 255, 0.06),
-               rgba(215, 201, 178, 0.05)
-            );
-      }
+      //    background:
+      //       radial-gradient(
+      //          ellipse 85% 25% at 75% 4%,
+      //          rgba(194, 165, 119, 0.11),
+      //          transparent 70%
+      //       ),
+      //       radial-gradient(
+      //          ellipse 75% 25% at 20% 48%,
+      //          rgba(181, 157, 119, 0.06),
+      //          transparent 72%
+      //       ),
+      //       linear-gradient(
+      //          to bottom,
+      //          rgba(255, 255, 255, 0.06),
+      //          rgba(215, 201, 178, 0.05)
+      //       );
+      // }
 
       article {
          grid-template-columns: 1fr;
