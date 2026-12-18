@@ -26,14 +26,14 @@ const BlogPostContent = ({ post }) => {
                         className={`post-image post-image--${item.variant}`}
                         key={index}
                      >
-                        <img
+                        {/* <img
                            src={item.src}
                            alt={item.alt}
-                        />
-                        {/* <img
+                        /> */}
+                        <img
                            src={getAssetUrl(item.src)} 
                            alt={item.alt}
-                        /> */}
+                        />
                      </figure>
                   )
                }
