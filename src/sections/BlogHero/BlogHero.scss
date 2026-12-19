@@ -15,8 +15,8 @@
    .form-group {
       --color-gradient: var(--color-dim);
 
-      // & > button {
-      //    filter: drop-shadow(0 0 10px lime);
-      // }
+      & > button {
+         filter: drop-shadow(0 0 10px var(--color-dim));
+      }
    }
 }

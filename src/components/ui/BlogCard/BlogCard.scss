@@ -55,8 +55,8 @@
       padding-inline: 20px;
       border-radius: var(--radius);
       border: 1px solid transparent;
-      background-color: var(--post-muted);
-      color: contrast-color(var(--post-muted));
+      background-color: var(--color-black);
+      color: contrast-color(var(--color-black));
       letter-spacing: 0.1em;
       transition:
          border 0.5s ease,
@@ -64,7 +64,7 @@
 
       @include hover {
          background-color: transparent;
-         border: 1px solid var(--post-border);
+         border: 1px solid var(--post-accent);
       }
    }
 }

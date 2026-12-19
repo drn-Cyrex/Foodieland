@@ -40,7 +40,12 @@
 }
 
 @keyframes directions-counter {
-   25%, 75% {
+   from {
+      opacity: 0.1;
+   }
+
+   25%,
+   75% {
       opacity: 1;
    }
 }

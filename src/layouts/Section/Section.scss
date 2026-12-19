@@ -30,21 +30,26 @@
 
 .title-effect {
    position: relative;
-   animation: show-scroll-title linear both;
-   animation-timeline: view(block);
-   animation-range: cover 0% cover 20%;
 }
 
-@keyframes show-scroll-title {
-   from {
-      top: -100px;
-      opacity: 0;
-      filter: blur(20px);
+@supports (animation-timeline: view()) {
+   .title-effect {
+      animation: show-scroll-title linear both;
+      animation-timeline: view(block);
+      animation-range: cover 0% cover 20%;
    }
-   to {
-      top: 0;
-      opacity: 1;
-      filter: blur(0);
+
+   @keyframes show-scroll-title {
+      from {
+         top: -100px;
+         opacity: 0;
+         filter: blur(20px);
+      }
+      to {
+         top: 0;
+         opacity: 1;
+         filter: blur(0);
+      }
    }
 }
 

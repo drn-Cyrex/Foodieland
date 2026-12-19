@@ -1,7 +1,5 @@
 .rcp-card-standard {
    position: relative;
-   transform: translateY(20px) scale(0.9);
-   opacity: 0;
    height: fit-content;
    inline-size: fluid(620, 280, desktop, mobile);
    border-radius: var(--radius);
@@ -13,7 +11,7 @@
    transition:
       background-color 0.5s ease,
       color 0.5s ease;
-   animation: asd linear both;
+   animation: recipe-card-middle linear both;
    animation-timeline: view(block);
    animation-range: cover 10% cover 33%;
 
@@ -26,7 +24,12 @@
    }
 }
 
-@keyframes asd {
+@keyframes recipe-card-middle {
+   from {
+      transform: translateY(20px) scale(0.9);
+      opacity: 0;
+   }
+
    to {
       transform: translateY(0) scale(1);
       opacity: 1;
