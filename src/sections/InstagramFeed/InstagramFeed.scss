@@ -9,7 +9,7 @@
 
 .instagram-feed__grid {
    --grid-columns: 4;
-   --grid-gap: 16px;
+   --grid-gap: 32px;
    place-items: center;
 
    @include below(laptop) {
@@ -23,11 +23,11 @@
 
          &:nth-child(odd) {
             z-index: 1;
-            transform: rotate(-5deg) translateX(25px);
+            transform: rotate(-5deg) translateX(20px) translateY(-15px);
          }
 
          &:nth-child(even) {
-            transform: rotate(5deg) translateX(-25px);
+            transform: rotate(5deg) translateX(-20px) translateY(10px);
          }
       }
    }
@@ -40,6 +40,5 @@
 .instagram-feed__button-wrapper {
    display: grid;
    justify-content: center;
-
    width: 100%;
 }

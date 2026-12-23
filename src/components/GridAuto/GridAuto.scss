@@ -1,6 +1,5 @@
 .grid-auto {
    --grid-auto-min-size: 410px;
-   --grid-auto-mobile-size: 260px;
    --grid-auto-gap: 40px;
 
    display: grid;
@@ -11,14 +10,11 @@
    gap: var(--grid-auto-gap);
 
    @include below(laptop) {
-      --grid-auto-min-size: 350px !important;
+      --grid-auto-min-size: 350px;
       --grid-auto-gap: 30px;
    }
 
-   @include below(mobile) {
-      grid-template-columns: repeat(
-         auto-fit,
-         minmax(var(--grid-auto-mobile-size), 1fr)
-      );
+   @include below(tablet) {
+         --grid-auto-min-size: 250px;
    }
 }
