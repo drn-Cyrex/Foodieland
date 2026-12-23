@@ -1,5 +1,4 @@
 import './BlogPostContent.scss'
-import { Image } from 'minista'
 import getAssetUrl from '@/utils/getAssetUrl'
 
 const BlogPostContent = ({ post }) => {

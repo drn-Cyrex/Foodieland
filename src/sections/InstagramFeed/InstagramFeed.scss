@@ -8,13 +8,28 @@
 }
 
 .instagram-feed__grid {
-   display: grid;
-   grid-template-columns: repeat(auto-fit, minmax(min(100%, 275px), 1fr));
+   --grid-columns: 4;
+   --grid-gap: 16px;
    place-items: center;
-   gap: 16px;
 
-   @include laptop {
+   @include below(laptop) {
+      --grid-columns: 2;
+      gap: var(--grid-gap);
+   }
 
+   @include below(tablet) {
+      li {
+         position: relative;
+
+         &:nth-child(odd) {
+            z-index: 1;
+            transform: rotate(-5deg) translateX(25px);
+         }
+
+         &:nth-child(even) {
+            transform: rotate(5deg) translateX(-25px);
+         }
+      }
    }
 }
 
@@ -22,8 +37,9 @@
    margin-top: fluid(80, 40, desktop, mobile);
 }
 
-.button-wrapper {
-   width: 100%;
+.instagram-feed__button-wrapper {
    display: grid;
    justify-content: center;
+
+   width: 100%;
 }

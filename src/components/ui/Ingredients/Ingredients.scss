@@ -4,9 +4,9 @@
    align-items: start;
    row-gap: fluid(48, 24, desktop, mobile);
 
-   @include tablet {
-      flex-wrap: wrap;
-      justify-content: left;
+   @include below(tablet) {
+         flex-wrap: wrap;
+         justify-content: center;
    }
 }
 

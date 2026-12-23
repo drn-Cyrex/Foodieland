@@ -107,7 +107,8 @@ export default defineConfig({
           @use "@/styles/core/functions" as *;
           @use "@/styles/core/media" as *;
           @use "@/styles/core/mixins" as *;
-        `,
+          @use "@/styles/core/breakpoints" as *;
+      `,
 
             silenceDeprecations: ["legacy-js-api"],
          },

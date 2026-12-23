@@ -1,5 +1,6 @@
 import './AuthorCard.scss'
 import clsx from 'clsx'
+
 import getAssetUrl from '@/utils/getAssetUrl'
 
 const AuthorCard = (props) => {
@@ -20,7 +21,9 @@ const AuthorCard = (props) => {
          />
 
          <div className="author-card__body">
-            <p className="author-card__name">{name}</p>
+            <p className="author-card__name">
+               {name}
+            </p>
 
             {date?.dateTime && (
                <time

@@ -1,5 +1,6 @@
 import './Section.scss'
 import clsx from 'clsx'
+
 import Button from '@/components/ui/Button/Button'
 import getPageUrl from '@/utils/getPageUrl'
 
@@ -13,7 +14,7 @@ const Section = (props) => {
       description,
       children,
       linkLabel,
-      linkPage
+      linkPage,
    } = props
 
    return (
@@ -30,7 +31,8 @@ const Section = (props) => {
             <h2
                className={clsx(
                   'section__title',
-                  titleEffect && 'title-effect')}
+                  titleEffect && 'title-effect'
+               )}
                id={titleId}
             >
                {title}

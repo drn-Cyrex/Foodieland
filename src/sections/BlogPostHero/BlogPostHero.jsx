@@ -1,5 +1,6 @@
 import './BlogPostHero.scss'
 import { Image } from 'minista'
+
 import AuthorCard from '@/components/ui/AuthorCard/AuthorCard'
 import RecipeBanner from '@/components/ui/RecipeBanner/RecipeBanner'
 

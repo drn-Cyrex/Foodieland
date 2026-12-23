@@ -1,15 +1,24 @@
 .grid-auto {
-   --inline-size: 410px;
-   --min-inline-size: 350px;
+   --grid-auto-min-size: 410px;
+   --grid-auto-mobile-size: 260px;
+   --grid-auto-gap: 40px;
 
    display: grid;
-   grid-template-columns: repeat(auto-fit, minmax(var(--inline-size), 1fr));
-   gap: fluid(40, 30, desktop, mobile);
+   grid-template-columns: repeat(
+      auto-fit,
+      minmax(var(--grid-auto-min-size), 1fr)
+   );
+   gap: var(--grid-auto-gap);
 
-   @include tablet {
+   @include below(laptop) {
+      --grid-auto-min-size: 350px !important;
+      --grid-auto-gap: 30px;
+   }
+
+   @include below(mobile) {
       grid-template-columns: repeat(
          auto-fit,
-         minmax(min(100%, var(--min-inline-size)), 1fr)
+         minmax(var(--grid-auto-mobile-size), 1fr)
       );
    }
 }

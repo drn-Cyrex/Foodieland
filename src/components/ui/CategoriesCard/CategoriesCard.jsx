@@ -1,27 +1,25 @@
 import './CategoriesCard.scss'
+import clsx from 'clsx'
 import { Image } from 'minista'
 
 const CategoriesCard = (props) => {
    const {
       title,
       imgSrc,
-      color,
       backgroundGradient,
-      borderGradient
    } = props
 
    const styles = {
       backgroundImage: backgroundGradient,
-      // borderImage: borderGradient,
    }
 
    return (
       <article
-         className='category-card'
+         // className='category-card'
+         className={clsx('category-card')}
          style={{ styles }}
       >
-
-         <Image src={imgSrc} />
+         <Image src={imgSrc} alt='' />
          <h3 className='category-card__title'>{title}</h3>
       </article>
    )

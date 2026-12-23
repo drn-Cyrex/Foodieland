@@ -1,4 +1,5 @@
 import "./RecipeHero.scss"
+
 import AuthorCard from "@/components/ui/AuthorCard/AuthorCard"
 import RecipeMeta from "@/components/ui/RecipeMeta/RecipeMeta"
 import Icon from "@/components/ui/Icon/Icon"

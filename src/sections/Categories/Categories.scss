@@ -1,0 +1,14 @@
+.grid.categories-list {
+   gap: fluid(40, 20, desktop, mobile);
+   @include below(laptop) {
+      --grid-columns: 3;
+   }
+
+   @include below(tablet) {
+      --grid-columns: 2;
+   }
+
+   @include below(mobile) {
+      --grid-columns: 1;
+   }
+}

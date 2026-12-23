@@ -3,7 +3,12 @@ import clsx from 'clsx'
 import { Icon as MinistaIcon } from 'minista'
 
 const Icon = (props) => {
-   const { className, name, hasFill = false, ariaLabel } = props
+   const {
+      className,
+      name,
+      hasFill = false,
+      ariaLabel,
+   } = props
 
    return (
       <span

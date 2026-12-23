@@ -6,7 +6,8 @@
    justify-content: space-between;
    gap: 16px;
 
-   @include tablet {
+
+   @include below(tablet-l) {
       flex-wrap: wrap;
    }
 }

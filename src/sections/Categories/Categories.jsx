@@ -1,7 +1,8 @@
 import './Categories.scss'
 import Section from '@/layouts/Section/Section'
-import Grid from '@/components/Grid/Grid'
 import CategoriesCard from '@/components/ui/CategoriesCard/CategoriesCard'
+import Grid from '@/components/Grid/Grid'
+
 
 const Categories = () => {
 
@@ -31,11 +32,6 @@ const Categories = () => {
          imgSrc: '/src/assets/images/categories/lunch.png',
          backgroundGradient: 'linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(253, 221, 159, 0.1) 100%)',
       },
-      {
-         title: 'Chocolate',
-         imgSrc: '/src/assets/images/categories/chocolate.png',
-         backgroundGradient: 'linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(210, 105, 30, 0.1) 100%)',
-      },
    ]
 
 
@@ -48,7 +44,7 @@ const Categories = () => {
          linkPage="/recipes"
          titleEffect
       >
-         <Grid columns={6} className='categories-list'>
+         <Grid className='categories-list grid--5'>
             {categories.map((category, index) => (
                <CategoriesCard {...category} key={index} />
             ))}

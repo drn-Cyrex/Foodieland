@@ -1,16 +1,17 @@
 .instagram__card {
    position: relative;
-   // min-height: 445px;
-   // max-width: 290px;
+   inline-size: fluid(255, 220, desktop, mobile);
+   aspect-ratio: 2 / 3;
+   padding-block: 20px;
    display: flex;
    flex-direction: column;
+   justify-content: space-between;
    border: 2px solid transparent;
    border-radius: var(--radius);
-
    background:
       linear-gradient(
             var(--color-black),
-            var(--color-dark, Canvas),
+            var(--color-black-light, Canvas),
             var(--color-accent-hover, Canvas),
             var(--color-black)
          )
@@ -22,8 +23,7 @@
             var(--color-accent)
          )
          border-box;
-
-   //isolation: isolate;
+   overflow: hidden;
 
    &::before,
    &::after {
@@ -38,22 +38,11 @@
       background: var(--color-dark, Canvas);
       filter: blur(7px);
    }
-   &::after {
-      z-index: -2;
-      background: conic-gradient(
-         from 0deg,
-         var(--color-accent),
-         var(--color-accent-hover),
-         var(--color-accent)
-      );
-      inset: -2.5px;
-      filter: blur(10px);
-      opacity: 0.7;
-   }
 }
 
 .instagram__card-header {
-   padding: 20px 30px 0;
+   padding-inline: 20px;
+   margin-bottom: 10px;
    display: flex;
    align-items: center;
    gap: 20px;
@@ -96,32 +85,32 @@
    color: var(--color-text-secondary);
 }
 
-.instagram__card--body {
-   display: flex;
-   flex-direction: column;
+.instagram__card-content {
    flex: 1;
-}
+   min-height: 0;
+   overflow: hidden;
 
-.instagram__card-img {
-   margin-inline: auto;
    img {
-      height: 350px;
-      max-width: 275px;
+      display: block;
+      scale: 1.1;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
    }
 }
 
-.instagram__card-icon {
-   margin-top: auto;
-   padding: 5px 30px 15px;
+.instagram__card-footer {
+   margin-top: 10px;
+   padding-inline: 20px;
    display: flex;
    gap: 13px;
-}
 
-.instagram__card-icon span {
-   width: 15px;
-   height: 15px;
+   span {
+      width: 15px;
+      height: 15px;
 
-   &:nth-child(4) {
-      margin-left: auto;
+      &:nth-child(4) {
+         margin-left: auto;
+      }
    }
 }

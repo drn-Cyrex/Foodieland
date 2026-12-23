@@ -1,7 +1,6 @@
 @use "../core/variables" as *;
-@use "../core/mixins" as *;
-@use "../core/media" as *;
 
+// Layout
 .container {
    width: 100%;
    max-width: var(--container-width);
@@ -9,38 +8,25 @@
    padding-inline: var(--container-padding);
 }
 
+// Accessibility
 .visually-hidden {
-   @include visually-hidden;
+   position: absolute;
+   width: 1px;
+   height: 1px;
+   padding: 0;
+   margin: -1px;
+   overflow: hidden;
+   clip-path: inset(50%);
+   white-space: nowrap;
+   border: 0;
 }
 
-// .visible-tablet {
-//    @include tablet-above {
-//       display: none !important;
-//    }
-// }
-
-.hidden-tablet {
-   @include tablet {
-      display: none !important;
-   }
-}
-
-// .visible-mobile {
-//    @include mobile-above {
-//       display: none !important;
-//    }
-// }
-
-.hidden-mobile {
-   @include mobile {
-      display: none !important;
-   }
-}
-
+// Utilities
 .no-scroll {
    overflow: hidden;
 }
 
+// Page-specific
 .post-page {
    background: linear-gradient(
       to bottom,

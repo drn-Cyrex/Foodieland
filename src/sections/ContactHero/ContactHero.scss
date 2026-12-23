@@ -4,7 +4,7 @@
    justify-content: center;
    gap: 40px;
 
-   @include tablet {
+   @include below(tablet) {
       flex-wrap: wrap;
    }
 }

@@ -1,4 +1,5 @@
 import "./RecipeDirections.scss"
+
 import Directions from "@/components/ui/Directions/Directions"
 
 const RecipeDirections = ({ recipe }) => {

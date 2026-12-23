@@ -4,7 +4,7 @@
    inline-size: fluid(620, 280, desktop, mobile);
    border-radius: var(--radius);
    background-position-y: center;
-   background-position-x: fluid(20, 0, desktop, mobile);
+   background-position-x: fluid(20, 0, desktop, mobile) center;
    background-repeat: no-repeat;
    background-size: fluid(190, 110, desktop, mobile);
    background-origin: content-box;

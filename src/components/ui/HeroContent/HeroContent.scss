@@ -2,12 +2,8 @@
    display: grid;
    grid-template-columns: 55% 1fr;
 
-   @include tablet-l {
-      grid-template-columns: 75% 1fr;
-   }
-   @include tablet {
+   @include below(tablet) {
       grid-template-columns: 100% 1fr;
-      border-radius: var(--radius);
    }
 }
 
@@ -17,61 +13,42 @@
    height: 640px;
    padding: 50px fluid(50, 15, laptop, tablet);
    gap: fluid(15, 5, desktop, mobile);
-   background-image: linear-gradient(
-      45deg,
-      oklch(0 0 0 / 50%),
-      oklch(0 0 0 / 20%)
-   );
-   backdrop-filter: blur(10px);
+   background: linear-gradient(45deg, oklch(0 0 0 / 50%), oklch(0 0 0 / 20%));
 
-   @include mobile {
+   backdrop-filter: blur(10px);
+   -webkit-backdrop-filter: blur(10px);
+
+   @include below(tablet) {
       backdrop-filter: blur(0px);
       background-color: oklch(0 0 0 / 50%);
    }
 }
 
 .hero-content__category {
-   position: relative; /* нужно для абсолюта искр */
-   isolation: isolate; /* изолируем z-index */
+   position: relative;
+   isolation: isolate;
    width: fit-content;
    height: fit-content;
-   padding: 7px 13px;
    display: inline-flex;
    align-items: center;
    gap: 16px;
-   //box-shadow: 0px -10px 10px -10px rgba(255, 68, 0, 0.5);
-   background-color: var(--color-black);
+   padding: 7px 13px;
    border-radius: var(--radius);
+   background-color: var(--color-black);
 
    img {
-      position: relative;
-      z-index: 1;
       display: inline-block;
-      height: 30px;
-      width: 30px;
-   }
-
-   span {
       position: relative;
       z-index: 1;
+      width: 30px;
+      height: 30px;
    }
 }
 
-/* контейнер-«слой» искр — растянут по бейджу */
-.hero-content__embers {
+.hero-content__category .ember {
    position: absolute;
-   inset: 0;
-   z-index: 0;
-   pointer-events: none; /* клики проходят сквозь */
-   border-radius: inherit;
-   /* overflow НЕ hidden — искры поднимаются вверх и выходят за контейнер */
-}
-
-/* одна искра */
-.ember {
-   position: absolute;
-   bottom: 4px; /* стартуют у нижнего края бейджа */
-   left: 50%; /* базово по центру, ниже переопределим */
+   bottom: 4px;
+   left: 50%;
    width: 3px;
    height: 3px;
    border-radius: 50%;
@@ -81,50 +58,55 @@
    animation: emberRise 1.8s ease-out infinite;
 }
 
-/* раскидываем искры по ширине и разводим по времени */
+.ember:nth-child(2) {
+   width: 2px;
+   height: 2px;
+}
+
+.ember:nth-child(4) {
+   width: 4px;
+   height: 4px;
+}
+
+.ember:nth-child(5) {
+   width: 2px;
+   height: 2px;
+}
+
 .ember:nth-child(1) {
    left: 12%;
    animation-delay: 0s;
    animation-duration: 1.6s;
 }
+
 .ember:nth-child(2) {
    left: 28%;
    animation-delay: 0.4s;
    animation-duration: 2s;
 }
+
 .ember:nth-child(3) {
    left: 44%;
    animation-delay: 0.9s;
    animation-duration: 1.7s;
 }
+
 .ember:nth-child(4) {
    left: 60%;
    animation-delay: 1.3s;
    animation-duration: 2.2s;
 }
+
 .ember:nth-child(5) {
    left: 76%;
    animation-delay: 0.6s;
    animation-duration: 1.9s;
 }
+
 .ember:nth-child(6) {
    left: 90%;
    animation-delay: 1.7s;
    animation-duration: 1.5s;
-}
-
-/* чуть разный размер — для «живости» */
-.ember:nth-child(2) {
-   width: 2px;
-   height: 2px;
-}
-.ember:nth-child(4) {
-   width: 4px;
-   height: 4px;
-}
-.ember:nth-child(5) {
-   width: 2px;
-   height: 2px;
 }
 
 @keyframes emberRise {
@@ -132,60 +114,25 @@
       opacity: 0;
       transform: translateY(0) scale(1);
    }
+
    15% {
       opacity: 1;
    }
+
    70% {
       opacity: 0.6;
    }
+
    100% {
       opacity: 0;
       transform: translateY(-18px) scale(0.4);
    }
 }
 
-/* уважаем настройки пользователя */
 @media (prefers-reduced-motion: reduce) {
    .ember {
       animation: none;
       opacity: 0;
-   }
-}
-.hero-content__category .ember {
-   position: absolute;
-   bottom: 4px;
-   width: 3px;
-   height: 3px;
-   border-radius: 50%;
-   background: orangered;
-   box-shadow: 0 0 6px 1px orangered;
-   pointer-events: none;
-   animation: rise 1.8s ease-out infinite;
-}
-.ember:nth-child(2) {
-   left: 20%;
-   animation-delay: 0.3s;
-}
-.ember:nth-child(3) {
-   left: 50%;
-   animation-delay: 0.9s;
-}
-.ember:nth-child(4) {
-   left: 75%;
-   animation-delay: 1.4s;
-}
-
-@keyframes rise {
-   0% {
-      opacity: 0;
-      transform: translateY(0) scale(1);
-   }
-   20% {
-      opacity: 1;
-   }
-   100% {
-      opacity: 0;
-      transform: translateY(-14px) scale(0.4);
    }
 }
 
@@ -194,17 +141,17 @@
 }
 
 .hero-description {
-   max-width: 57ch;
+   max-width: 30ch;
 }
 
 .hero-content__footer {
+   margin-top: auto;
    display: flex;
    justify-content: space-between;
    align-items: center;
-   column-gap: 16px;
-   margin-top: auto;
+   gap: 16px;
 
-   @include mobile {
+   @include below(laptop) {
       flex-direction: column;
       align-items: stretch;
       row-gap: 20px;

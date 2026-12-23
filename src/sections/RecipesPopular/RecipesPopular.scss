@@ -1,0 +1,5 @@
+.grid.recipes-popular {
+   @include below(tablet-l) {
+      --grid-columns: 1;
+   }
+}

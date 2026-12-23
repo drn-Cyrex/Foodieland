@@ -1,8 +1,10 @@
 import "./RecipeCardStandard.scss"
-import RecipeMeta from "../RecipeMeta/RecipeMeta"
 import clsx from 'clsx'
+
 import getAssetUrl from "@/utils/getAssetUrl"
 import getPageUrl from "@/utils/getPageUrl"
+
+import RecipeMeta from "../RecipeMeta/RecipeMeta"
 
 const RecipeCardStandard = (props) => {
    const {

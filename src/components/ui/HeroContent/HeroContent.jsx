@@ -1,6 +1,7 @@
 import './HeroContent.scss'
-import { Image } from 'minista'
 import clsx from 'clsx'
+import { Image } from 'minista'
+
 import Icon from '../Icon/Icon'
 import AuthorCard from '../AuthorCard/AuthorCard'
 import Button from '../Button/Button'
@@ -21,15 +22,14 @@ const HeroContent = (props) => {
 
          <div className='hero-content__body'>
 
-            <div className='hero-content__category'>
-               <div
-                  className='hero-content__embers' aria-hidden='true'
-               >
-                  {Array.from(
-                     { length: 6 }, (_, i) => (
-                        <span key={i} className='ember' />
-                     ))}
-               </div>
+            <div
+               className='hero-content__category' aria-hidden='true'
+            >
+               {Array.from(
+                  { length: 6 }, (_, i) => (
+                     <span key={i} className='ember' />
+                  ))}
+
                <Image
                   className='hero-content__category-image'
                   src={category.imgSrc}
@@ -49,7 +49,10 @@ const HeroContent = (props) => {
                   className='hero-content__author'
                   {...author}
                />
-               <Button href="/" className="hero-content__button" >
+               <Button
+                  href="/"
+                  className="hero-content__button"
+               >
                   <span>View Recipe</span>
                   <Icon name='play' hasFill />
                </Button>

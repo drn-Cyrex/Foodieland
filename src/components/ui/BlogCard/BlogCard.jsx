@@ -25,7 +25,6 @@ const BlogCard = (props) => {
                href={`${import.meta.env.BASE_URL}blog/${slug}`}
                className="blog-card__link"
             >
-
                more details
             </a>
          </div>

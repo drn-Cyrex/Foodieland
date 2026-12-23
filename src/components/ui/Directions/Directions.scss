@@ -18,7 +18,7 @@
    animation-timeline: view();
    animation-range: cover 5%;
 
-   @include tablet {
+   @include below(laptop) {
       margin-left: 10px;
    }
 

@@ -1,4 +1,5 @@
 import "./RecipeIngredients.scss"
+
 import Ingredients from "@/components/ui/Ingredients/Ingredients"
 
 const RecipeIngredients = ({ recipe }) => {

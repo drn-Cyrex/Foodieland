@@ -1,45 +1,53 @@
-.grid {
-   --gridColumns: 1;
+/*
+| Grid
+| Базовый CSS Grid-компонент.
+| По умолчанию:|
+|   --grid-columns: 1|
+| Поэтому:|
+|   <Grid />|
+| даст одну колонку.
+| Для фиксированного количества колонок:
+|   <Grid className="grid--3" />
+|   <Grid className="grid--4" />
+| и т.д.
+| Доступно от 1 до 12 колонок.
+| Grid намеренно НЕ содержит автоматических breakpoint-ов.
+| Например:
+|   .grid--4
+| всегда означает 4 колонки.
+| Если конкретному компоненту нужно:
+|   desktop → 4
+|   tablet  → 2
+|   mobile  → 1
+| responsive-правило задаётся непосредственно в компоненте,
+| а не зашивается в универсальный Grid.
+| Это позволяет одному и тому же Grid использоваться
+| в разных частях проекта с разной responsive-логикой.
 
+|   <Grid className="grid--3">
+|      ...
+|   </Grid>
+| Responsive:
+|   .recipes {
+|      @include below(laptop) {
+|         --grid-columns: 2;
+|      }
+|      @include below(tablet) {
+|         --grid-columns: 1;
+|      }
+|   }
+|
+*/
+
+.grid {
+   --grid-columns: 1;
    display: grid;
-   grid-template-columns: repeat(var(--gridColumns), 1fr);
+   grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
    gap: fluid(40, 30, desktop, mobile);
 
    @for $i from 1 through 12 {
       &--#{$i} {
-         --gridColumns: #{$i};
-      }
-   }
-
-   // GRID--3
-   &--3 {
-      @include laptop {
-         place-items: center;
-         --gridColumns: 2;
-      }
-
-      @include tablet {
-         place-items: center;
-         --gridColumns: 2;
-      }
-
-      @media (max-width: 700px) {
-         --gridColumns: 1;
-      }
-   }
-
-   // GRID--6
-   &--6 {
-      @include desktop {
-         --gridColumns: 4;
-      }
-
-      @include tablet {
-         --gridColumns: 3;
-      }
-
-      @include mobile {
-         --gridColumns: 2;
+         --grid-columns: #{$i};
       }
    }
 }

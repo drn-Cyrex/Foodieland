@@ -25,11 +25,11 @@
 }
 
 .recipe__banner {
-   @include hover($mobile-active: false, $touch-fallback: true) {
-      h3 {
-         color: var(--color-title-hover);
-      }
-   }
+   // @include hover($mobile-active: false, $touch-fallback: true) {
+   //    h3 {
+   //       color: var(--color-title-hover);
+   //    }
+   // }
 }
 
 .recipe__banner span {
@@ -54,13 +54,13 @@
    animation: rotate-image 60s linear infinite;
 }
 
-.recipe__banner {
-   @include hover($mobile-active: false, $touch-fallback: true) {
-      > img {
-         animation-play-state: paused;
-      }
-   }
-}
+// .recipe__banner {
+//    @include hover($mobile-active: false, $touch-fallback: true) {
+//       > img {
+//          animation-play-state: paused;
+//       }
+//    }
+// }
 
 /* ========================================
    MINI
@@ -84,7 +84,7 @@
    );
    overflow: visible;
 
-   @include tablet {
+   @include below(tablet-l) {
       left: auto;
       right: -9%;
    }
@@ -122,12 +122,10 @@
    display: none;
 }
 
-/* ========================================
-   HOVER
-   ======================================== */
-
 .recipe__banner {
-   @include hover($mobile-active: true, $touch-fallback: true) {
+   // @include hover($mobile-active: true, $touch-fallback: true) {}
+
+   @include hover {
       .recipe__banner-image {
          animation-play-state: paused;
       }
@@ -136,10 +134,6 @@
       }
    }
 }
-
-/* ========================================
-   ANIMATIONS
-   ======================================== */
 
 @keyframes rotate-image {
    from {

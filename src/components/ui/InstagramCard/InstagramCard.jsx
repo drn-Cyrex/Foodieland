@@ -1,5 +1,6 @@
 import "./InstagramCard.scss"
 import { Image } from "minista"
+
 import Icon from "../Icon/Icon"
 
 const InstagramCard = (props) => {
@@ -23,20 +24,16 @@ const InstagramCard = (props) => {
             </div>
          </header>
 
-         <div className="instagram__card--body">
-
-            <div className="instagram__card-img">
-               <Image src={imgSrc} />
-            </div>
-
-            <div className="instagram__card-icon">
-               <Icon name={'like'} />
-               <Icon name={'comment'} />
-               <Icon name={'share'} />
-               <Icon name={'save'} />
-            </div>
-
+         <div className="instagram__card-content">
+            <Image src={imgSrc} />
          </div>
+
+         <footer className="instagram__card-footer">
+            <Icon name={'like'} />
+            <Icon name={'comment'} />
+            <Icon name={'share'} />
+            <Icon name={'save'} />
+         </footer>
       </div>
    )
 }

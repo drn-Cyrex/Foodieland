@@ -1,12 +1,10 @@
 import './Socials.scss'
-import Icon from '../Icon/Icon'
 import clsx from 'clsx'
 
+import Icon from '../Icon/Icon'
 
 const Socials = (props) => {
-   const {
-      className,
-   } = props
+   const { className } = props
 
    const links = [
       {
@@ -24,19 +22,19 @@ const Socials = (props) => {
    ]
 
    return (
-      <div
-         className={clsx('soc1als', className)}
-      >
+      <div className={clsx('soc1als', className)}>
          <ul className="soc1als__list">
-            {links.map(({ label, icon }, index) => (
-               <li className="soc1als__item" key={index}>
+            {links.map(({ label, icon }) => (
+               <li className="soc1als__item" key={icon}>
                   <a
                      className="soc1als__link"
                      href="/"
                      title={label}
                   >
-                     <span className="visually-hidden">{label}
+                     <span className="visually-hidden">
+                        {label}
                      </span>
+
                      <Icon name={icon} hasFill />
                   </a>
                </li>
@@ -45,6 +43,5 @@ const Socials = (props) => {
       </div>
    )
 }
-
 
 export default Socials

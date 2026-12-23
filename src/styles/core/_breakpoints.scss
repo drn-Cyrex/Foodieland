@@ -1,3 +1,14 @@
+@use "sass:map";
+/*
+| 320  — минимальная поддерживаемая ширина
+| 600  — tablet
+| 768  — large tablet
+| 1024 — laptop
+| 1440 — desktop
+| 1920 — large desktop
+|
+*/
+
 $breakpoints: (
    mobile: 320,
    tablet: 600,
@@ -6,3 +17,150 @@ $breakpoints: (
    desktop: 1440,
    desktop-l: 1920,
 );
+
+
+/*
+| Breakpoint value
+| Возвращает breakpoint из карты.
+| Пример:
+|   .element {
+|      width: bp(tablet);
+|   }
+| Результат:
+|   width: 600px;
+| Можно использовать функцию и внутри других Sass-функций.
+*/
+
+@function bp($key) {
+   @if map.has-key($breakpoints, $key) {
+      @return map.get($breakpoints, $key) * 1px;
+   }
+
+   @error "Unknown breakpoint `#{$key}`. Available breakpoints: #{map.keys($breakpoints)}.";
+}
+
+
+/*
+| Above
+| Стили применяются начиная с указанной ширины.
+| Например:
+|   @include above(tablet) {
+|      ...
+|   }
+| означает:
+|   min-width: 600px
+| Используем для mobile-first подхода:
+|   базовые стили → mobile
+|   above(tablet) → tablet+
+|   above(laptop) → laptop+
+|   above(desktop) → desktop+
+|
+*/
+
+@mixin above($key) {
+   @media (min-width: bp($key)) {
+      @content;
+   }
+}
+
+
+/*
+| Below
+| Стили применяются до указанной ширины.
+| Например:
+|   @include below(laptop) {
+|      ...
+|   }
+| означает:
+|   max-width: 1024px
+| Обычно предпочтительно использовать `above()`,
+| если компонент строится по mobile-first принципу.
+*/
+
+@mixin below($key) {
+   @media (max-width: bp($key)) {
+      @content;
+   }
+}
+
+
+/*
+| Between
+| Стили применяются только между двумя breakpoint-ами.
+| Пример:
+|   @include between(tablet, laptop) {
+|      ...
+|   }
+| Результат:
+|   min-width: 600px
+|   max-width: 1024px
+| Используем только тогда, когда действительно нужен
+| отдельный диапазон.
+
+*/
+
+@mixin between($min, $max) {
+   @media (min-width: bp($min)) and (max-width: bp($max)) {
+      @content;
+   }
+}
+
+
+/*
+| Hover
+| Универсальная обработка hover / active для разных типов устройств.
+| Параметры:
+| $mobile-active:
+|   true  → на touch-устройствах используем :active
+|   false → :active не добавляем
+| $touch-fallback:
+|   true → на touch-устройствах эффект применяется постоянно
+|   false → эффект применяется только при :active
+| Пример:
+|   .button {
+|      @include hover {
+|         transform: translateY(-2px);
+|      }
+|   }
+| Для обычной кнопки этого обычно достаточно.
+*/
+
+@mixin hover(
+   $mobile-active: true,
+   $touch-fallback: false
+) {
+   /*
+   | Устройства с настоящей поддержкой hover
+   */
+   @media (any-hover: hover) {
+      &:hover {
+         @content;
+      }
+   }
+   /*
+   | Touch-устройства
+   | На touch нет нормального hover.
+   | Поэтому при необходимости используем :active.
+
+   */
+   @if $mobile-active {
+      @media (any-hover: none) {
+         &:active {
+            @content;
+         }
+      }
+   }
+   /*
+   | Touch fallback
+   | Иногда нужно оставить эффект постоянно включённым
+   | на touch-устройствах.
+   | Использовать осторожно — это не стандартное поведение
+   | большинства интерактивных элементов.
+   */
+
+   @if $touch-fallback {
+      @media (any-hover: none) {
+         @content;
+      }
+   }
+}

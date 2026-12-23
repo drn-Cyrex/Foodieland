@@ -1,7 +1,9 @@
 import './BlogContent.scss'
+
 import Section from '@/layouts/Section/Section'
 import BlogCard from '@/components/ui/BlogCard/BlogCard'
 import GridAuto from '@/components/GridAuto/GridAuto'
+
 import { getAllPosts } from "@/api/blog"
 
 const BlogContent = () => {

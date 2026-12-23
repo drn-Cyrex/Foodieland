@@ -1,23 +1,25 @@
 .category-card {
    position: relative;
-   height: fluid(150, 120, desktop, mobile);
-
    display: flex;
    align-items: flex-end;
    justify-content: center;
+   block-size: fluid(160, 100, desktop, mobile);
+   //inline-size: fluid(180, 110, desktop, mobile);
+   padding: fluid(30, 20, desktop, mobile);
    border-radius: var(--radius);
-   box-shadow: 0px 10px 10px 0px var(--color-black);
+   box-shadow: 0 10px 10px var(--color-black);
 }
 
 .category-card img {
    position: absolute;
-   top: fluid(-50, -30, desktop, mobile);
+   top: -25px;
    left: 50%;
+   inline-size: fluid(100, 60, desktop, mobile);
+   block-size: fluid(100, 60, desktop, mobile);
    transform: translateX(-50%);
    filter: drop-shadow(5px 5px 10px var(--color-black));
 }
 
 .category-card__title {
-   font-size: 18px;
-   padding-bottom: fluid(30, 10, desktop, mobile);
+   font-size: fluid(18, 16, desktop, mobile);
 }

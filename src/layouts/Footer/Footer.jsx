@@ -3,22 +3,22 @@ import Logo from "@/components/ui/Logo/Logo"
 import Socials from "@/components/ui/Socials/Socials"
 import getPageUrl from "@/utils/getPageUrl"
 
-const Footer = () => {
-   const footerLinks = [
-      {
-         label: "Recipes",
-         href: "/recipes",
-      },
-      {
-         label: "Blog",
-         href: "/blog",
-      },
-      {
-         label: "Contact",
-         href: "/contact",
-      },
-   ]
+const footerLinks = [
+   {
+      label: "Recipes",
+      href: "/recipes",
+   },
+   {
+      label: "Blog",
+      href: "/blog",
+   },
+   {
+      label: "Contact",
+      href: "/contact",
+   },
+]
 
+const Footer = () => {
    return (
       <footer className="footer">
          <div className="footer__main container">
@@ -32,7 +32,8 @@ const Footer = () => {
             </div>
 
             <nav
-               className="footer__navigation" aria-label="Footer navigation"
+               className="footer__navigation"
+               aria-label="Footer navigation"
             >
                <span className="footer__navigation-title">
                   Explore
@@ -63,12 +64,18 @@ const Footer = () => {
                © 2026 Foodieland. All rights reserved.
             </p>
 
-            <span className="footer__signature" aria-hidden="true">
+            <span
+               className="footer__signature"
+               aria-hidden="true"
+            >
                FOODIELAND
             </span>
          </div>
 
-         <div className="footer__decor" aria-hidden="true">
+         <div
+            className="footer__decor"
+            aria-hidden="true"
+         >
             FOODIELAND
          </div>
       </footer>

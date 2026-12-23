@@ -4,8 +4,8 @@
    border-radius: var(--radius);
    box-shadow: 5px 3px 7px 0 var(--color-black);
 
-   @include tablet-l {
-      max-width: 80%;
+   @include below(laptop) {
+      max-width: fit-content;
    }
 }
 

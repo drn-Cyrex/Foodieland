@@ -12,7 +12,6 @@ const Grid = (props) => {
 
    return (
       <ul
-         // className={clsx(`grid grid--${columns}`, className)}
          className={clsx(`grid grid--${columns}`, className)}
       >
          {children.map((child, index) => (

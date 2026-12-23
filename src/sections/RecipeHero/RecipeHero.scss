@@ -12,7 +12,14 @@
 }
 
 .recipe-hero__info {
-   @include tablet-l {
+   // @include tablet-l {
+   //    > h2,
+   //    > p {
+   //       margin-right: 50px;
+   //    }
+   // }
+
+   @include below(tablet) {
       > h2,
       > p {
          margin-right: 50px;
@@ -49,7 +56,15 @@
    display: flex;
    gap: fluid(32, 5, desktop, mobile);
 
-   @include tablet-l {
+   // @include tablet-l {
+   //    position: absolute;
+   //    top: 0;
+   //    right: 0;
+   //    flex-direction: column;
+   //    align-self: flex-start;
+   // }
+
+   @include below(tablet) {
       position: absolute;
       top: 0;
       right: 0;
@@ -84,7 +99,11 @@
    justify-content: center;
    gap: fluid(40, 20, desktop, mobile);
 
-   @include tablet-l {
+   // @include tablet-l {
+   //    flex-wrap: wrap;
+   // }
+
+   @include below(laptop) {
       flex-wrap: wrap;
    }
 }

@@ -3,9 +3,9 @@
    max-width: 1024px;
    aspect-ratio: 16 / 9;
 
-   @include tablet-l {
-      max-width: 90%;
-   }
+   // @include tablet-l {
+   //    max-width: 90%;
+   // }
 }
 .recipe-hero__video-player {
    width: 100%;

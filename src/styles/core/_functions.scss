@@ -1,47 +1,125 @@
 @use "sass:math";
 @use "sass:map";
 @use "sass:meta";
+
 @use "variables" as *;
 @use "breakpoints" as *;
 
-/* Z-index */
+/*
+| Z-index
+| Получение z-index из общей карты $z-index.
+| Пример:
+|   .header {
+|      z-index: z(header);
+|   }
+| Если ключ отсутствует — Sass выдаст warning,
+| а функция вернёт null.
+*/
+
 @function z($key) {
    @if map.has-key($z-index, $key) {
       @return map.get($z-index, $key);
    }
-
-   @warn "Z-index key `#{$key}` not found in \$z-index map.";
+   @warn "Z-index key `#{$key}` not found in $z-index map.";
    @return null;
 }
+/*
+| Fluid
+| Создаёт адаптивное значение через clamp().
+| Синтаксис:
+|   fluid($max, $min, $max-vw, $min-vw)
+| где:
+|   $max    — максимальное значение в px
+|   $min    — минимальное значение в px
+|   $max-vw — breakpoint максимального размера
+|   $min-vw — breakpoint минимального размера
+| Например:
+|   font-size: fluid(48, 32, desktop, mobile);
+| Получим значение, которое:
+|   - не меньше 32px;
+|   - не больше 48px;
+|   - плавно изменяется между 320px и 1440px viewport.
+| Можно использовать и обычные числа вместо breakpoint:
+|   width: fluid(1200, 320, 1440, 320);
+| Но для проекта предпочтительнее использовать
+| именованные breakpoint-ы:
+|   fluid(1200, 320, desktop, mobile);
+| Почему здесь clamp()
+| clamp() позволяет избежать большого количества media queries:
+|   вместо:
+|      @include ...
+|      @include ...
+|      @include ...
+| получаем одно плавное значение.
 
-
-@function bp($value) {
-   @if meta.type-of($value) == number {
-      @return $value;
-   }
-
-   @if map.has-key($breakpoints, $value) {
-      @return map.get($breakpoints, $value);
-   }
-
-   @error "Unknown breakpoint: #{$value}";
-}
+*/
 
 @function fluid($max, $min, $max-vw, $min-vw) {
-   $max-vw: bp($max-vw);
-   $min-vw: bp($min-vw);
-
+   /*
+   | Breakpoints
+   | bp() принимает имя breakpoint-а и возвращает значение
+   | с единицей px.
+   | Для расчётов единица нам не нужна, поэтому
+   | strip-unit() возвращает чистое число.
+   */
+   $max-vw: strip-unit(bp($max-vw));
+   $min-vw: strip-unit(bp($min-vw));
+   /*
+   | Convert px → rem
+   | В проекте предполагается базовый размер:
+   |   16px = 1rem
+   */
    $min-rem: math.div($min, 16) * 1rem;
    $max-rem: math.div($max, 16) * 1rem;
-
+   /*
+   | Calculate linear interpolation
+   | Формула:
+   |   y = slope * x + intercept
+   | Она позволяет получить значение между двумя
+   | заданными точками viewport.
+   |
+   */
    $slope: math.div(($max - $min), ($max-vw - $min-vw));
-   $intercept: $min - $slope * $min-vw;
-
+   $intercept: $min - ($slope * $min-vw);
+   /*
+   | Limit precision
+   | Слишком длинные decimal значения создают
+   | бессмысленный CSS.
+   | Оставляем 5 знаков после запятой.
+   */
    $slope: math.div(math.round($slope * 100000), 100000);
-
+   /*
+   | Final clamp()
+   | Пример результата:
+   |   clamp(
+   |      2rem,
+   |      calc(0.85714rem + 2.85714vw),
+   |      3rem
+   |   )
+   */
    @return clamp(
       #{$min-rem},
       calc(#{math.div($intercept, 16)}rem + #{$slope * 100}vw),
       #{$max-rem}
    );
+}
+/*
+| Strip unit
+| Убирает единицу измерения у числа.
+| Например:
+|   strip-unit(600px) → 600
+|   strip-unit(32rem) → 32
+|   strip-unit(600)   → 600
+| Используется внутри fluid().
+*/
+@function strip-unit($value) {
+   @if meta.type-of($value) != "number" {
+      @error "strip-unit() expects a number, got `#{meta.type-of($value)}`.";
+   }
+
+   @if math.is-unitless($value) {
+      @return $value;
+   }
+
+   @return math.div($value, $value * 0 + 1);
 }

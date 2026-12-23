@@ -1,13 +1,14 @@
-import "./Subscribe.scss"
-import Field from "@/components/ui/Field/Field"
-import Section from "@/layouts/Section/Section"
-import clsx from "clsx"
+import './Subscribe.scss'
+import clsx from 'clsx'
+
+import Field from '@/components/ui/Field/Field'
+import Section from '@/layouts/Section/Section'
 
 const Subscribe = (props) => {
    const {
       lightSubscribe,
       lightField,
-      container = true
+      container = true,
    } = props
 
    return (
@@ -15,14 +16,13 @@ const Subscribe = (props) => {
          className={clsx(
             'subscribe',
             container && 'container',
-            lightSubscribe && `subscribe--${lightSubscribe}`
+            lightSubscribe && `subscribe--${lightSubscribe}`,
          )}
          title="Deliciousness to your inbox"
          titleId="subscribe"
          description="Get fresh recipes, cooking inspiration, and delicious ideas delivered straight to your inbox. Subscribe and never miss a new recipe from Foodieland."
          isHeaderVertical
       >
-
          <form className="subscribe-form__mail" action="">
             <Field
                lightField={lightField}
@@ -34,11 +34,8 @@ const Subscribe = (props) => {
                iconName="mail"
             />
          </form>
-
       </Section>
    )
 }
 
 export default Subscribe
-
-

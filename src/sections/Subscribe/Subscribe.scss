@@ -1,8 +1,8 @@
 .subscribe {
    position: relative;
-   padding-block: fluid(50, 25, desktop, mobile);
    display: grid;
    place-items: center;
+   padding-block: fluid(50, 25, desktop, mobile);
    background: linear-gradient(var(--color-accent-bg), var(--color-bg));
    border-top-left-radius: var(--radius);
    border-top-right-radius: var(--radius);
@@ -17,7 +17,11 @@
    background: linear-gradient(var(--post-accent), var(--color-bg));
 
    .section__title {
+      background: none;
+      -webkit-background-clip: initial;
+      background-clip: initial;
       -webkit-text-fill-color: var(--post-text);
+      color: var(--post-text);
    }
 
    .section__description {

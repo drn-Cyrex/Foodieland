@@ -150,27 +150,6 @@
 
 @media (max-width: 767px) {
    .post-content {
-      // &::before {
-      //    inset: -60px -15% -100px;
-
-      //    background:
-      //       radial-gradient(
-      //          ellipse 85% 25% at 75% 4%,
-      //          rgba(194, 165, 119, 0.11),
-      //          transparent 70%
-      //       ),
-      //       radial-gradient(
-      //          ellipse 75% 25% at 20% 48%,
-      //          rgba(181, 157, 119, 0.06),
-      //          transparent 72%
-      //       ),
-      //       linear-gradient(
-      //          to bottom,
-      //          rgba(255, 255, 255, 0.06),
-      //          rgba(215, 201, 178, 0.05)
-      //       );
-      // }
-
       article {
          grid-template-columns: 1fr;
          gap: 50px;

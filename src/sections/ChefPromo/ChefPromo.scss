@@ -5,14 +5,14 @@
    text-wrap: balance;
    overflow: clip;
 
-   // &::before {
-   //    content: "";
-   //    position: absolute;
-   //    inset: 0;
-   //    background: linear-gradient(transparent 80%, var(--color-bg) 95%);
-   // }
+   &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(transparent 80%, var(--color-bg) 95%);
+   }
 
-   @include tablet {
+   @include below(tablet) {
       flex-wrap: wrap;
       justify-content: center;
       gap: 10px;

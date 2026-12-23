@@ -1,6 +1,6 @@
 import './Header.scss'
-import Logo from '@/components/ui/Logo/Logo'
 import classNames from 'classnames'
+import Logo from '@/components/ui/Logo/Logo'
 import Socials from '@/components/ui/Socials/Socials'
 import ButtonDropdown from '@/components/ui/ButtonDropdown/ButtonDropdown'
 import getPageUrl from '@/utils/getPageUrl'
@@ -8,7 +8,9 @@ import getPageUrl from '@/utils/getPageUrl'
 const Header = (props) => {
    const { url } = props
 
-   const currentPage = `${import.meta.env.BASE_URL}${url.replace(/^\/+/, '')}`
+   // Use the same URL helper for both menu links and the current page.
+   // This keeps BASE_URL handling in one place and works on GitHub Pages.
+   const currentPage = getPageUrl(url)
 
    const menuItems = [
       {
@@ -37,13 +39,16 @@ const Header = (props) => {
             <div className="line line__hover"></div>
             <div className="line line__active"></div>
 
-            <nav className="header__nav" data-js-overlay-menu-mobile="">
+            <nav
+               className="header__nav"
+               data-js-overlay-menu-mobile=""
+            >
                <ul className="header__list">
-                  {menuItems.map(({ label, href }, index) => (
-                     <li key={index}>
+                  {menuItems.map(({ label, href }) => (
+                     <li key={href}>
                         <a
                            className={classNames('header__link', {
-                              'is-active-page': href === currentPage
+                              'is-active-page': href === currentPage,
                            })}
                            href={href}
                         >
@@ -55,6 +60,7 @@ const Header = (props) => {
             </nav>
 
             <Socials className="header__soc1als" />
+
             <ButtonDropdown />
          </div>
       </header>
