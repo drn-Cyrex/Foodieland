@@ -22,10 +22,8 @@
          position: relative;
 
          &:nth-child(odd) {
-            z-index: 1;
             transform: rotate(-5deg) translateX(20px) translateY(-15px);
          }
-
          &:nth-child(even) {
             transform: rotate(5deg) translateX(-20px) translateY(10px);
          }
