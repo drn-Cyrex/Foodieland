@@ -1,4 +1,5 @@
 import './Hero.scss'
+
 import HeroContent from '@/components/ui/HeroContent/HeroContent'
 
 const Hero = () => {

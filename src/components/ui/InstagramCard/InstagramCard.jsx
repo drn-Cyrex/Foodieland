@@ -19,7 +19,7 @@ const InstagramCard = (props) => {
                   Foodieland
                </h4>
                <span className="instagram__card-location">
-                  Tokyo: Japan
+                  Grodno: Belarus
                </span>
             </div>
          </header>

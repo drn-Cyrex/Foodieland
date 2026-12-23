@@ -1,5 +1,6 @@
 .grid.categories-list {
-   gap: fluid(40, 20, desktop, mobile);
+   column-gap: fluid(40, 20, desktop, mobile) ;
+   row-gap: 40px;
    @include below(laptop) {
       --grid-columns: 3;
    }

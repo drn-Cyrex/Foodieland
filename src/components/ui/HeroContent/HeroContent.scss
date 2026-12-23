@@ -13,14 +13,19 @@
    height: 640px;
    padding: 50px fluid(50, 15, laptop, tablet);
    gap: fluid(15, 5, desktop, mobile);
-   background: linear-gradient(45deg, oklch(0 0 0 / 50%), oklch(0 0 0 / 20%));
+   background: linear-gradient(
+      to right,
+      oklch(0 0 0 / 60%),
+      50%,
+      transparent
+   );
 
    backdrop-filter: blur(10px);
    -webkit-backdrop-filter: blur(10px);
 
    @include below(tablet) {
       backdrop-filter: blur(0px);
-      background-color: oklch(0 0 0 / 50%);
+      background-color: oklch(0 0 0 / 33%);
    }
 }
 
