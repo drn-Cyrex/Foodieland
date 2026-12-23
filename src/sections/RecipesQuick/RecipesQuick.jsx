@@ -1,4 +1,3 @@
-
 import "./RecipesQuick.scss"
 import Section from "@/layouts/Section/Section"
 import GridAuto from "@/components/GridAuto/GridAuto"
