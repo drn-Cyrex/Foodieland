@@ -1,5 +1,9 @@
+import getPageUrl from '@/utils/getPageUrl'
 import './RecipeBanner.scss'
+
 import clsx from 'clsx'
+
+
 import { Image } from 'minista'
 
 const RecipeBanner = (props) => {
@@ -22,7 +26,7 @@ const RecipeBanner = (props) => {
             'recipe__banner',
             mode && `recipe__banner-${mode}`
          )}
-         href='/'
+         href={getPageUrl('/foodieland')}
       >
 
          {mode === 'mini' ? (
