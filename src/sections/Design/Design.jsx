@@ -8,11 +8,11 @@ const Design = () => {
          content: [
             {
                titleD: 'design',
-               imageD: '/images/design/1-HomePage-D.png',
+               imageD: 'images/design/1-HomePage-D.png',
             },
             {
                titleR: 'redesign',
-               imageR: '/images/design/1-HomePage-R1.png',
+               imageR: 'images/design/1-HomePage-R1.png',
             },
          ],
       },
@@ -21,11 +21,11 @@ const Design = () => {
          content: [
             {
                titleD: 'design',
-               imageD: '/images/design/3-RecipeDetails-D.png',
+               imageD: 'images/design/3-RecipeDetails-D.png',
             },
             {
                titleR: 'redesign',
-               imageR: '/images/design/3-RecipeDetails-R1.png',
+               imageR: 'images/design/3-RecipeDetails-R1.png',
             },
          ],
       },
@@ -34,11 +34,11 @@ const Design = () => {
          content: [
             {
                titleD: 'design',
-               imageD: '/images/design/4-BlogListPage-D.png',
+               imageD: 'images/design/4-BlogListPage-D.png',
             },
             {
                titleR: 'redesign',
-               imageR: '/images/design/4-BlogListPage-R.png',
+               imageR: 'images/design/4-BlogListPage-R.png',
             },
          ],
       },
@@ -47,11 +47,11 @@ const Design = () => {
          content: [
             {
                titleD: 'design',
-               imageD: '/images/design/5-BlogPostPage-D.png',
+               imageD: 'images/design/5-BlogPostPage-D.png',
             },
             {
                titleR: 'redesign',
-               imageR: '/images/design/5-BlogPostPage-R.png',
+               imageR: 'images/design/5-BlogPostPage-R.png',
             },
          ],
       },
@@ -60,11 +60,11 @@ const Design = () => {
          content: [
             {
                titleD: 'design',
-               imageD: '/images/design/6-ContactPage-D.png',
+               imageD: 'images/design/6-ContactPage-D.png',
             },
             {
                titleR: 'redesign',
-               imageR: '/images/design/6-ContactPage-R.png',
+               imageR: 'images/design/6-ContactPage-R.png',
             },
          ],
       },
