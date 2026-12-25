@@ -1,172 +1,262 @@
-# 🚀 Starter Minista — современный стартовый шаблон
+# 🍳 Foodieland
 
-Готовый минималистичный стартовый шаблон на **Minista**, включающий:
+**Foodieland** is a responsive recipe and food content website built with **React, Minista and SCSS**.
 
-- Чистую структуру проекта
-- SCSS‑архитектуру
-- Поддержку alias `@/`
-- Готовую конфигурацию Minista
-- Поддержку PostCSS
-- Готовую структуру для будущих компонентов и страниц
+The project started as a frontend implementation of an existing food website design and was later expanded into a complete **UI/UX redesign**. The redesign focuses on creating a stronger visual identity, clearer content hierarchy, improved responsive layouts, and a more editorial approach to presenting recipes and culinary content.
+
+🌐 **Live Demo:** https://drn-cyrex.github.io/Foodieland/
 
 ---
 
-## 📦 Установка
+## ✨ About the Project
+
+Foodieland is designed as a modern culinary platform where users can explore recipes, discover food-related content, read blog posts, and get in touch through a contact page.
+
+The project combines frontend development with visual design work. Existing pages were not simply reproduced — several parts of the interface were redesigned to create a more distinctive and cohesive experience.
+
+The main design goals were:
+
+- creating a stronger visual identity
+- improving typography and content hierarchy
+- creating clearer and more balanced layouts
+- improving responsive behavior across screen sizes
+- giving imagery a more important role in the interface
+- creating a more editorial presentation for blog content
+- maintaining a consistent design language across different pages
+
+The **Design** section of the website presents the original interfaces alongside their redesigned versions.
+
+---
+
+## 🎨 Design & Redesign
+
+A significant part of the project was dedicated to redesigning the original Foodieland interface.
+
+The redesign explores different visual approaches depending on the type of content while maintaining a consistent overall system.
+
+### Main design principles
+
+- **Visual hierarchy** — important content is given stronger emphasis through typography, spacing and composition.
+- **Editorial layouts** — especially for the blog, where content is presented more like a culinary magazine.
+- **Typography** — different typefaces and weights are used to establish hierarchy and personality.
+- **Imagery** — food photography is treated as an essential part of the visual experience rather than simple decoration.
+- **Responsive composition** — layouts adapt to different screen sizes while preserving the intended visual hierarchy.
+- **Consistency** — colors, spacing, typography and components follow a shared visual language throughout the project.
+
+The project includes redesigns of:
+
+- Home Page
+- Recipe Details Page
+- Blog List Page
+- Blog Post Page
+- Contact Page
+
+---
+
+## 🖥️ Pages
+
+### Home
+
+The main landing page introduces the platform and provides access to popular recipes, categories, chef content, Instagram content and additional recipe collections.
+
+### Recipe Details
+
+A dedicated recipe page with structured information about ingredients, instructions and recipe-related content.
+
+### Blog
+
+The blog consists of:
+
+- Blog List Page
+- Blog Post Page
+
+The blog redesign moves away from the original dark visual style and uses a lighter editorial direction inspired by modern culinary magazines.
+
+### Contact
+
+A dedicated contact page with a structured contact form and custom form field styling.
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+- **React**
+- **Minista**
+- **JavaScript (ES Modules)**
+- **SCSS**
+
+### Styling & UI
+
+- **PostCSS**
+- **Autoprefixer**
+- **postcss-pxtorem**
+- CSS custom properties
+- Responsive layouts
+- CSS Grid
+- Flexbox
+- CSS pseudo-classes
+
+### Libraries
+
+- **Swiper** — interactive hero slider
+- **IMask** — input masking
+- **clsx**
+- **classnames**
+
+---
+
+## 📱 Responsive Design
+
+The website is designed to work across a wide range of screen sizes.
+
+The responsive system covers:
+
+- mobile devices
+- tablets
+- laptops
+- desktop screens
+- large desktop displays
+
+The layout uses CSS Grid, Flexbox and custom responsive utilities to adapt spacing, typography, images and component layouts depending on the viewport.
+
+---
+
+## 🧩 Project Structure
+
+```text
+Foodieland/
+│
+├── public/
+│   └── ...
+│
+├── src/
+│   ├── assets/
+│   │   ├── images/
+│   │   ├── fonts/
+│   │   └── ...
+│   │
+│   ├── components/
+│   │   ├── RecipeCard/
+│   │   ├── BlogCard/
+│   │   └── ...
+│   │
+│   ├── data/
+│   │   └── ...
+│   │
+│   ├── layouts/
+│   │   ├── Header/
+│   │   ├── Footer/
+│   │
+│   ├── pages/
+│   │   ├── Home/
+│   │   ├── Recipes/
+│   │   ├── Blog/
+│   │   ├── Contact/
+│   │   └── ...
+│   │
+│   └── styles/
+│       ├── base/
+│       ├── components/
+│       ├── functions/
+│       ├── breakpoints/
+│       └── ...
+│
+├── jsconfig.json
+├── minista.config.js
+├── package.json
+├── postcss.config.js
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/drn-Cyrex/Starter_Minista.git
-cd Starter_Minista
+git clone https://github.com/drn-Cyrex/Foodieland.git
+
+cd Foodieland
+
 npm install
 ```
 
 ---
 
-## 🏁 Скрипты
+## 🚀 Available Scripts
 
-| Команда           | Описание                      |
-| ----------------- | ----------------------------- |
-| `npm start`       | Запуск dev‑сервера Minista    |
-| `npm run build`   | Сборка проекта в `dist/`      |
-| `npm run preview` | Локальный предпросмотр сборки |
-
----
-
-## 🧩 Alias `@/`
-
-Alias настроен через `jsconfig.json`:
-
-```json
-{
-   "compilerOptions": {
-      "baseUrl": "./src",
-      "paths": {
-         "@/*": ["*"]
-      }
-   }
-}
-```
-
-Использование:
-
-```js
-import Header from "@/components/Header";
-import "@/styles/main.scss";
-```
+| Command | Description |
+| --- | --- |
+| `npm start` | Starts the Minista development server |
+| `npm run build` | Builds the production version |
+| `npm run preview` | Previews the production build locally |
 
 ---
 
-## 🛠 Minista config
+## 🌐 Deployment
 
-Файл `minista.config.js`:
+The project is deployed using **GitHub Pages**.
 
-```js
-import { defineConfig } from "minista";
+The production build uses a repository-specific base path so that assets and routes work correctly when the application is served from GitHub Pages.
 
-export default defineConfig({
-   assets: {
-      include: ["./src/assets/**/*"],
-   },
-});
-```
+### Live website
+
+https://drn-cyrex.github.io/Foodieland/
 
 ---
 
-## 🎨 SCSS и PostCSS
+## 📐 Development Approach
 
-В проекте используется:
+The project was developed with a focus on reusable components and maintainable styling.
 
-- SCSS для стилей
-- PostCSS (autoprefixer)
+Instead of creating every page as an isolated implementation, common interface elements were extracted into reusable components and shared styles.
 
-Файл `postcss.config.js`:
+The SCSS architecture is organized around:
 
-```js
-export default {
-   plugins: {
-      autoprefixer: {},
-   },
-};
-```
+- reusable variables
+- responsive breakpoints
+- utility functions
+- component-level styles
+- layout styles
+- shared typography and spacing
 
----
-
-## 📁 Структура проекта
-
-```
-Starter_Minista/
-│
-├── public/               # Публичные файлы
-│
-├── src/
-│   ├── assets/           # Изображения, шрифты, медиа
-│   ├── components/       # Компоненты
-│   ├── styles/           # SCSS стили
-│   ├── index.html        # Главная страница
-│   └── main.js           # Точка входа
-│
-├── jsconfig.json         # Alias @/
-├── minista.config.js     # Конфигурация Minista
-├── package.json
-└── postcss.config.js
-```
+This makes it easier to maintain consistent behavior across the website and extend the project with new pages or components.
 
 ---
 
-## 🌐 Деплой на GitHub Pages
+## 🔍 What I Practiced
 
-Добавь в `minista.config.js`:
+This project allowed me to work with several areas of modern frontend development:
 
-```js
-const repo = process.env.GITHUB_REPOSITORY?.split("/")[1] ?? "";
-
-export default defineConfig({
-   base: process.env.GITHUB_ACTIONS ? `/${repo}/` : "/",
-});
-```
-
-Создай workflow:
-
-```
-.github/workflows/deploy.yml
-```
-
-```yaml
-name: Deploy to GitHub Pages
-
-on:
-   push:
-      branches: ["main"]
-
-permissions:
-   contents: write
-
-jobs:
-   build:
-      runs-on: ubuntu-latest
-
-      steps:
-         - uses: actions/checkout@v4
-         - uses: actions/setup-node@v4
-           with:
-              node-version: 20
-
-         - run: npm ci
-         - run: npm run build
-
-         - uses: peaceiris/actions-gh-pages@v4
-           with:
-              github_token: ${{ secrets.GITHUB_TOKEN }}
-              publish_dir: ./dist
-```
+- building responsive interfaces from design references
+- translating visual designs into reusable React components
+- developing multi-page websites with Minista
+- creating responsive CSS Grid and Flexbox layouts
+- structuring a scalable SCSS architecture
+- working with dynamic recipe and blog content
+- implementing forms and native browser validation
+- working with responsive images and media
+- creating interactive sliders with Swiper
+- implementing GitHub Pages deployment
+- redesigning existing interfaces while preserving their functionality
 
 ---
 
-## 📄 Лицензия
+## 🎯 Project Goals
 
-MIT — свободно используй и модифицируй.
+The main goal was not only to reproduce an existing design, but to develop a complete frontend project and use it as an opportunity to experiment with **UI/UX, responsive design and visual systems**.
+
+Foodieland combines implementation and redesign into one project:
+
+> **Build the interface, understand the design, then improve it.**
 
 ---
 
-## 🎉 Готово!
+## 📄 License
 
-Этот шаблон — отличная база для любых Minista‑проектов: лендингов, UI‑компонентов, прототипов и продакшн‑сайтов.
+This project is intended primarily as a personal portfolio and learning project.
+
+---
